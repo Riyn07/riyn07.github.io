@@ -1,22 +1,7 @@
-# riyn07 — Developer Portfolio
+# Javier González · riyn07
 
-Static portfolio for GitHub Pages. No frameworks, build step or external dependencies.
+Bilingual portfolio for GitHub Pages. Open index.html locally to preview the English homepage, or es.html for Spanish. Each version links to the corresponding ERP case study. Both share the same 31 demonstration screenshots.
 
-## Publish
+To update the existing GitHub Pages repository, copy the contents of this folder into its publishing root, keeping the assets directory in place. No build step is required.
 
-1. Create a public repository named `riyn07.github.io` in the `riyn07` account.
-2. Upload the contents of this folder to the repository root, not the enclosing folder.
-3. Go to Settings → Pages → Build and deployment. Choose Deploy from a branch, select `main` and `/ (root)`, then Save.
-4. Open https://riyn07.github.io/ once GitHub has deployed it.
-
-## Customize
-
-- `index.html`: profile, project overview, skills and contact.
-- `erp.html`: ERP case study and filterable screenshot gallery.
-- `style.css`: appearance and responsive layouts.
-- `gallery.js`: screenshot filtering and accessible image viewer.
-- `assets/`: existing demo screenshots and conceptual architecture illustration.
-
-Exile Workbench is presented as an in-development independent project. Add its actual repository URL and screenshots when available. LinkedIn is not linked because the profile URL has not been supplied.
-
-ERP source code is not included. Before publishing, verify that the company authorizes the public showcase and its screenshots, even with fictional records.
+The ERP was developed as a team project. The screenshots use fictional data. Its source code remains private. Exile Workbench is a personal project in development.

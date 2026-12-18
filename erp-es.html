@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Javier González · ERP Consulting System</title>
+  <meta name="description" content="Conoce el proyecto ERP, mis aportaciones y 31 capturas con datos de prueba.">
+  <meta name="theme-color" content="#091522">
+  <link rel="alternate" hreflang="en" href="erp.html">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/icon.svg">
+  <script defer src="portfolio.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+<header class="top"><div class="wrap top-inner">
+ <a class="brand" href="es.html"><span aria-hidden="true">&lt;/&gt;</span>riyn07</a>
+ <nav aria-label="Navegación principal">
+  <a href="es.html#projects">Proyectos</a>
+  <a href="es.html#about">Sobre mí</a>
+  <a class="nav-skills" href="es.html#skills">Tecnologías</a>
+ </nav>
+ <div class="switch"><a hreflang="en" id="language" aria-label="Switch to English" href="erp.html"><span class="">EN</span><span class="current">ES</span></a></div>
+</div></header>
+<main id="main">
+
+<section class="case-hero"><div class="wrap">
+ <a class="back" href="es.html#projects">← Proyectos</a>
+ <p class="eyebrow accent">Desarrollo full stack en equipo</p>
+ <h1>ERP Consulting<br><span>System.</span></h1>
+ <p class="intro">Desarrollamos en equipo una aplicación web para una consultoría. Conecta las propuestas comerciales, las tareas de cada proyecto y los recursos que necesita el equipo.</p>
+ <div class="actions"><a class="btn primary" href="#gallery">Ver 31 capturas ↓</a><a class="btn secondary" href="#contributions">Mis aportaciones</a></div>
+</div></section>
+<div class="wrap">
+ <div class="case-image"><img src="assets/screenshots/dashboard-overview.webp" alt="Panel con calendario e indicadores de proyectos"><p>Interfaz en español · Datos ficticios · Código privado</p></div>
+ <section class="section bio"><h2>De la tarea a la reserva</h2>
+ <div><p>El responsable de un proyecto solicita portátiles para una tarea. El almacén necesita saber qué unidades están disponibles en esas fechas y cuántas quedan por comprar.</p>
+ <p>La tarea permite consultar sus solicitudes de material. Desde Logística se pueden revisar las existencias, consultar las reservas y seguir las entregas y devoluciones.</p></div></section>
+ <section class="section" id="contributions"><h2>Mis aportaciones</h2>
+ <div class="skill-grid">
+ <article><h3>Disponibilidad</h3><p>Trabajé en las comprobaciones de existencias, las solicitudes de compra y los conflictos entre reservas de salas.</p></article>
+ <article><h3>Búsqueda de registros</h3><p>Mejoré el buscador global, la navegación por proyectos y los filtros de las tablas compartidas.</p></article>
+ <article><h3>Accesos y pruebas</h3><p>Revisé los permisos de cada perfil y escribí pruebas de regresión con PHPUnit.</p></article>
+ </div></section>
+ <section class="section"><h2>Arquitectura de la aplicación</h2>
+ <div class="architecture"><a href="assets/architecture-es.svg"><img src="assets/architecture-es.svg" alt="Esquema conceptual de la interfaz Blade y JavaScript, servicios de Laravel y base de datos relacional"></a></div></section>
+ <section class="section" id="gallery"><h2>Galería de capturas</h2>
+ <div class="filters" role="group" aria-label="Filtrar capturas"><button class="filter" data-filter="all" aria-pressed="true">Todas</button><button class="filter" data-filter="0" aria-pressed="false">Vista general</button><button class="filter" data-filter="1" aria-pressed="false">Comercial</button><button class="filter" data-filter="2" aria-pressed="false">Proyectos</button><button class="filter" data-filter="3" aria-pressed="false">Logística</button><button class="filter" data-filter="4" aria-pressed="false">Administración</button></div>
+ <p id="count" class="muted small" aria-live="polite">31 capturas</p>
+ <div class="gallery"><figure class="shot" data-group="0">
+  <a class="shot-link" href="assets/screenshots/login-screen.webp" data-title="Inicio de sesión"><img src="assets/screenshots/login-screen.webp" alt="Inicio de sesión" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Inicio de sesión</h3><p>Acceso a la aplicación interna.</p></figcaption>
+</figure>
+<figure class="shot" data-group="0">
+  <a class="shot-link" href="assets/screenshots/dashboard-overview.webp" data-title="Panel de actividad"><img src="assets/screenshots/dashboard-overview.webp" alt="Panel de actividad" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Panel de actividad</h3><p>Proyectos, tareas pendientes, indicadores comerciales y calendario.</p></figcaption>
+</figure>
+<figure class="shot" data-group="1">
+  <a class="shot-link" href="assets/screenshots/companies-directory.webp" data-title="Directorio de empresas"><img src="assets/screenshots/companies-directory.webp" alt="Directorio de empresas" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Directorio de empresas</h3><p>Fichas de clientes, proveedores y colaboradores con buscador.</p></figcaption>
+</figure>
+<figure class="shot" data-group="1">
+  <a class="shot-link" href="assets/screenshots/commercial-proposals.webp" data-title="Propuestas comerciales"><img src="assets/screenshots/commercial-proposals.webp" alt="Propuestas comerciales" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Propuestas comerciales</h3><p>Estado, destinatarios, vigencia, revisión e importes.</p></figcaption>
+</figure>
+<figure class="shot" data-group="1">
+  <a class="shot-link" href="assets/screenshots/proposal-general.webp" data-title="Nueva propuesta · Datos generales"><img src="assets/screenshots/proposal-general.webp" alt="Nueva propuesta · Datos generales" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Nueva propuesta · Datos generales</h3><p>Primer paso para preparar una propuesta comercial.</p></figcaption>
+</figure>
+<figure class="shot" data-group="1">
+  <a class="shot-link" href="assets/screenshots/proposal-recipients.webp" data-title="Nueva propuesta · Destinatarios"><img src="assets/screenshots/proposal-recipients.webp" alt="Nueva propuesta · Destinatarios" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Nueva propuesta · Destinatarios</h3><p>Selección de destinatarios antes de elaborar el presupuesto.</p></figcaption>
+</figure>
+<figure class="shot" data-group="1">
+  <a class="shot-link" href="assets/screenshots/proposal-budget.webp" data-title="Nueva propuesta · Presupuesto"><img src="assets/screenshots/proposal-budget.webp" alt="Nueva propuesta · Presupuesto" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Nueva propuesta · Presupuesto</h3><p>Catálogo de servicios, impuestos y partidas agrupadas.</p></figcaption>
+</figure>
+<figure class="shot" data-group="1">
+  <a class="shot-link" href="assets/screenshots/service-engagement.webp" data-title="Encargo"><img src="assets/screenshots/service-engagement.webp" alt="Encargo" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Encargo</h3><p>Acuerdo comercial aceptado con proyectos, tareas y condiciones económicas.</p></figcaption>
+</figure>
+<figure class="shot" data-group="2">
+  <a class="shot-link" href="assets/screenshots/projects-list.webp" data-title="Listado de proyectos"><img src="assets/screenshots/projects-list.webp" alt="Listado de proyectos" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Listado de proyectos</h3><p>Búsqueda, estado, responsables y progreso de los proyectos.</p></figcaption>
+</figure>
+<figure class="shot" data-group="2">
+  <a class="shot-link" href="assets/screenshots/project-overview.webp" data-title="Ficha del proyecto"><img src="assets/screenshots/project-overview.webp" alt="Ficha del proyecto" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Ficha del proyecto</h3><p>Presupuesto, avance, fecha límite y resumen de ejecución.</p></figcaption>
+</figure>
+<figure class="shot" data-group="2">
+  <a class="shot-link" href="assets/screenshots/project-planning.webp" data-title="Planificación del proyecto"><img src="assets/screenshots/project-planning.webp" alt="Planificación del proyecto" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Planificación del proyecto</h3><p>Cronograma con filtros por responsable, departamento y estado.</p></figcaption>
+</figure>
+<figure class="shot" data-group="2">
+  <a class="shot-link" href="assets/screenshots/project-departments.webp" data-title="Departamentos"><img src="assets/screenshots/project-departments.webp" alt="Departamentos" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Departamentos</h3><p>Departamentos y responsabilidades vinculados al proyecto.</p></figcaption>
+</figure>
+<figure class="shot" data-group="2">
+  <a class="shot-link" href="assets/screenshots/project-team.webp" data-title="Equipo"><img src="assets/screenshots/project-team.webp" alt="Equipo" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Equipo</h3><p>Miembros del proyecto y funciones asignadas.</p></figcaption>
+</figure>
+<figure class="shot" data-group="2">
+  <a class="shot-link" href="assets/screenshots/project-activity.webp" data-title="Actividad del proyecto"><img src="assets/screenshots/project-activity.webp" alt="Actividad del proyecto" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Actividad del proyecto</h3><p>Historial de cambios de estado, avance y fecha de finalización.</p></figcaption>
+</figure>
+<figure class="shot" data-group="2">
+  <a class="shot-link" href="assets/screenshots/project-types.webp" data-title="Tipos de proyecto"><img src="assets/screenshots/project-types.webp" alt="Tipos de proyecto" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Tipos de proyecto</h3><p>Catálogo de categorías de proyectos y servicios.</p></figcaption>
+</figure>
+<figure class="shot" data-group="2">
+  <a class="shot-link" href="assets/screenshots/work-center.webp" data-title="Centro de trabajo"><img src="assets/screenshots/work-center.webp" alt="Centro de trabajo" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Centro de trabajo</h3><p>Proyectos, tareas y detalle de la tarea seleccionada en tres columnas.</p></figcaption>
+</figure>
+<figure class="shot" data-group="2">
+  <a class="shot-link" href="assets/screenshots/work-planning.webp" data-title="Planificación de tareas"><img src="assets/screenshots/work-planning.webp" alt="Planificación de tareas" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Planificación de tareas</h3><p>Edición de estado, prioridad, responsable y departamento.</p></figcaption>
+</figure>
+<figure class="shot" data-group="2">
+  <a class="shot-link" href="assets/screenshots/work-materials.webp" data-title="Material de la tarea"><img src="assets/screenshots/work-materials.webp" alt="Material de la tarea" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Material de la tarea</h3><p>Consulta de necesidades de material, solicitudes y reservas.</p></figcaption>
+</figure>
+<figure class="shot" data-group="2">
+  <a class="shot-link" href="assets/screenshots/work-spaces.webp" data-title="Espacios de la tarea"><img src="assets/screenshots/work-spaces.webp" alt="Espacios de la tarea" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Espacios de la tarea</h3><p>Seguimiento de las necesidades de espacio y las solicitudes de salas.</p></figcaption>
+</figure>
+<figure class="shot" data-group="3">
+  <a class="shot-link" href="assets/screenshots/logistics-overview.webp" data-title="Panel de logística"><img src="assets/screenshots/logistics-overview.webp" alt="Panel de logística" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Panel de logística</h3><p>Solicitudes, entregas, devoluciones, compras y mantenimiento.</p></figcaption>
+</figure>
+<figure class="shot" data-group="3">
+  <a class="shot-link" href="assets/screenshots/inventory-management.webp" data-title="Inventario"><img src="assets/screenshots/inventory-management.webp" alt="Inventario" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Inventario</h3><p>Existencias por almacén, unidades utilizables, filtros y reservas.</p></figcaption>
+</figure>
+<figure class="shot" data-group="3">
+  <a class="shot-link" href="assets/screenshots/material-reservations.webp" data-title="Reservas de material"><img src="assets/screenshots/material-reservations.webp" alt="Reservas de material" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Reservas de material</h3><p>Unidades reservadas, entregadas y devueltas por proyecto y tarea.</p></figcaption>
+</figure>
+<figure class="shot" data-group="3">
+  <a class="shot-link" href="assets/screenshots/purchasing-workflow.webp" data-title="Compras"><img src="assets/screenshots/purchasing-workflow.webp" alt="Compras" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Compras</h3><p>Necesidades aprobadas pendientes de compra, con prioridad y cantidades.</p></figcaption>
+</figure>
+<figure class="shot" data-group="3">
+  <a class="shot-link" href="assets/screenshots/maintenance-incidents.webp" data-title="Mantenimiento e incidencias"><img src="assets/screenshots/maintenance-incidents.webp" alt="Mantenimiento e incidencias" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Mantenimiento e incidencias</h3><p>Incidencias de recursos, unidades bloqueadas y plazos de revisión.</p></figcaption>
+</figure>
+<figure class="shot" data-group="3">
+  <a class="shot-link" href="assets/screenshots/logistics-request-panel.webp" data-title="Solicitud logística"><img src="assets/screenshots/logistics-request-panel.webp" alt="Solicitud logística" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Solicitud logística</h3><p>Formulario lateral con prioridad y vinculación a tareas.</p></figcaption>
+</figure>
+<figure class="shot" data-group="4">
+  <a class="shot-link" href="assets/screenshots/global-navigation.webp" data-title="Navegación global"><img src="assets/screenshots/global-navigation.webp" alt="Navegación global" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Navegación global</h3><p>Accesos directos por categorías con navegación por teclado.</p></figcaption>
+</figure>
+<figure class="shot" data-group="4">
+  <a class="shot-link" href="assets/screenshots/global-search.webp" data-title="Buscador global"><img src="assets/screenshots/global-search.webp" alt="Buscador global" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Buscador global</h3><p>Resultados de navegación y registros comerciales.</p></figcaption>
+</figure>
+<figure class="shot" data-group="4">
+  <a class="shot-link" href="assets/screenshots/dark-mode.webp" data-title="Tema oscuro"><img src="assets/screenshots/dark-mode.webp" alt="Tema oscuro" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Tema oscuro</h3><p>Listado de propuestas comerciales en modo oscuro.</p></figcaption>
+</figure>
+<figure class="shot" data-group="4">
+  <a class="shot-link" href="assets/screenshots/roles-permissions.webp" data-title="Roles y permisos"><img src="assets/screenshots/roles-permissions.webp" alt="Roles y permisos" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Roles y permisos</h3><p>Gestión de perfiles protegidos y número de cuentas asignadas.</p></figcaption>
+</figure>
+<figure class="shot" data-group="4">
+  <a class="shot-link" href="assets/screenshots/user-management.webp" data-title="Usuarios"><img src="assets/screenshots/user-management.webp" alt="Usuarios" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Usuarios</h3><p>Cuentas, roles, estados y responsabilidades.</p></figcaption>
+</figure>
+<figure class="shot" data-group="4">
+  <a class="shot-link" href="assets/screenshots/audit-log.webp" data-title="Registro de actividad"><img src="assets/screenshots/audit-log.webp" alt="Registro de actividad" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
+  <figcaption><h3>Registro de actividad</h3><p>Filtros para consultar acciones de usuarios y cambios en los módulos.</p></figcaption>
+</figure>
+</div></section>
+</div>
+<dialog id="lightbox" aria-labelledby="light-title">
+ <div class="dialog-head"><h2 id="light-title">Captura</h2><button class="close" aria-label="Cerrar">×</button></div>
+ <a id="original" target="_blank" rel="noopener" title="Abrir a tamaño completo"><img id="light-image" alt=""></a>
+ <div class="dialog-controls"><button id="prev">← Anterior</button><span id="position" aria-live="polite"></span><button id="next">Siguiente →</button></div>
+</dialog>
+</main>
+<footer class="wrap footer"><a href="https://github.com/riyn07">GitHub ↗</a><a href="https://www.linkedin.com/in/javier-gonzalez-2a8b423a1/">LinkedIn ↗</a><a href="#main">Volver arriba ↑</a></footer>
+<script src="gallery.js" defer></script>
+</body>
+</html>

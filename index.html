@@ -1,4 +1,82 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Full-stack developer portfolio featuring ERP Consulting System and Exile Workbench."><meta name="theme-color" content="#101c2b"><title>riyn07 — Developer Portfolio</title><link rel="stylesheet" href="style.css"><link rel="icon" href="assets/icon.svg" type="image/svg+xml"></head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap top-inner"><a class="brand" href="index.html"><span class="monogram">R<span>.</span></span> riyn07</a><nav aria-label="Main navigation"><a href="index.html#projects">Projects</a><a href="index.html#skills">Skills</a><a href="https://github.com/riyn07">GitHub ↗</a></nav></div></header><main id="main"><section class="hero"><div class="wrap hero-grid"><div><p class="eyebrow accent">DEVELOPER PORTFOLIO / 01</p><h1>Building software<br>for <span>real workflows.</span></h1><p class="intro">Full-stack development with a focus on practical applications, maintainable code and thoughtful user interfaces.</p><div class="actions"><a class="btn primary" href="#projects">Explore my work ↓</a><a class="btn secondary" href="https://github.com/riyn07">GitHub profile ↗</a></div></div><div class="hero-aside"><span class="eyebrow">FOCUS AREAS</span><div><span>01</span> Business applications</div><div><span>02</span> Resource management</div><div><span>03</span> Simulation &amp; tooling</div><div><span>04</span> Software quality</div></div></div></section>
-<section class="wrap section" id="projects"><div class="section-head"><div><p class="eyebrow">SELECTED WORK</p><h2>Projects.</h2></div><p>Enterprise software and independent development.</p></div><article class="project featured"><a class="project-visual" href="erp.html"><img src="assets/screenshots/work-center.webp" alt="ERP work center with task details and project navigation"><span class="visual-label">REAL APPLICATION / DEMO DATA</span></a><div class="project-copy"><p class="eyebrow">01 / TEAM PROJECT · PRIVATE SOURCE</p><h3>ERP Consulting System</h3><p>A full-stack enterprise resource planning platform built collaboratively from scratch. Connecting commercial operations, project delivery and resource logistics.</p><div class="tags"><span>Laravel</span><span>PHP</span><span>SQL</span><span>JavaScript</span></div><a class="text-link" href="erp.html">Explore case study &amp; gallery →</a></div></article>
-<article class="project secondary-project"><div class="exile-visual" aria-hidden="true"><div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div><div class="diamond"></div><span>EXILE<br>WORKBENCH</span><small>SIMULATION / OPTIMIZATION</small></div><div class="project-copy"><p class="eyebrow">02 / INDEPENDENT PROJECT · IN DEVELOPMENT</p><h3>Exile Workbench</h3><p>A companion tool for Path of Exile 2 focused on build simulation, equipment optimization and crafting planning.</p><div class="tags"><span>React</span><span>TypeScript</span><span>Node.js</span></div><p class="muted small">Project showcase and repository link not yet included.</p></div></article></section>
-<section class="wrap section skills" id="skills"><div class="section-head"><div><p class="eyebrow">TECHNICAL TOOLKIT</p><h2>Skills &amp; approach.</h2></div></div><div class="skill-grid"><article><span class="eyebrow">01 / BACKEND</span><h3>Application logic</h3><p>PHP, Laravel, relational SQL databases and business workflow implementation.</p></article><article><span class="eyebrow">02 / FRONTEND</span><h3>User interfaces</h3><p>Blade, JavaScript, HTML, CSS, React and TypeScript.</p></article><article><span class="eyebrow">03 / QUALITY</span><h3>Reliable development</h3><p>Automated feature tests, regression checks, Git, issues and pull requests.</p></article></div></section><section class="wrap section contact"><div><p class="eyebrow">CONNECT</p><h2>Find me on GitHub.</h2><p>Follow my work and development projects.</p></div><a class="btn primary" href="https://github.com/riyn07">Visit riyn07 ↗</a></section></main><footer class="wrap footer"><span>riyn07 / Developer portfolio</span><a href="https://github.com/riyn07">GitHub ↗</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Javier González · Full-stack developer</title>
+  <meta name="description" content="My full-stack work in Laravel and React, from team projects in logistics to a personal tool for Path of Exile 2.">
+  <meta name="theme-color" content="#091522">
+  <link rel="alternate" hreflang="es" href="es.html">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/icon.svg">
+  <script defer src="portfolio.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap top-inner">
+ <a class="brand" href="index.html"><span aria-hidden="true">&lt;/&gt;</span>riyn07</a>
+ <nav aria-label="Main navigation">
+  <a href="index.html#projects">Projects</a>
+  <a href="index.html#about">About me</a>
+  <a class="nav-skills" href="index.html#skills">Skills</a>
+ </nav>
+ <div class="switch"><a hreflang="es" id="language" aria-label="Cambiar a español" href="es.html"><span class="current">EN</span><span class="">ES</span></a></div>
+</div></header>
+<main id="main">
+
+<section class="hero">
+ <div class="wrap intro-grid">
+  <div class="lead">
+   <p class="hello">Hi, I’m <strong>Javier González</strong></p>
+   <h1>Full-stack<br><span>developer.</span></h1>
+   <p class="intro">I build web applications for teams managing projects and inventory. In my spare time, I develop simulation tools for players.</p>
+   <div class="actions"><a class="btn primary" href="#projects">View projects ↓</a><a class="btn secondary" href="https://www.linkedin.com/in/javier-gonzalez-2a8b423a1/">LinkedIn ↗</a><a class="plain" href="https://github.com/riyn07">GitHub ↗</a></div>
+  </div>
+  <div class="art" aria-hidden="true"><canvas id="knot" width="1150" height="1000"></canvas></div>
+ </div>
+</section>
+<section class="wrap section" id="projects">
+ <h2>Selected projects</h2>
+ <div class="works">
+  <article class="work">
+   <a class="cover erp" href="erp.html"><img src="assets/screenshots/work-center.webp" alt="ERP work center with a task selected"></a>
+   <div class="copy">
+    <p class="status">Team project · Private source code</p>
+    <h3>ERP Consulting System</h3>
+    <p>I worked on the steps between requesting equipment for a task and reserving it from a warehouse. I also improved the global search and added regression tests.</p>
+    <div class="tags"><span>PHP</span><span>Laravel</span><span>JavaScript</span><span>SQL</span></div>
+    <a class="text-link" href="erp.html">View case study →</a>
+   </div>
+  </article>
+  <article class="work">
+   <div class="cover exile" aria-hidden="true"><div class="seal"></div><div>EXILE<small>WORKBENCH</small></div></div>
+   <div class="copy">
+    <p class="status wip">Personal project · In development</p>
+    <h3>Exile Workbench</h3>
+    <p>I’m building a tool for Path of Exile 2 players. The goal is to compare equipment choices and estimate their impact on a character before spending resources on crafting.</p>
+    <div class="tags"><span>React</span><span>TypeScript</span><span>Node.js</span></div>
+    <details><summary>What I’m working on</summary>
+    <p>I’m working on importing characters from Path of Building 2 and comparing simulation results against it. Another challenge is checking which item modifiers can appear together.</p></details>
+   </div>
+  </article>
+ </div>
+</section>
+<section class="wrap section bio" id="about">
+ <h2>About me</h2>
+ <div><p>I like working on the rules behind an interface. If two people try to book the same room, what should the second person see?</p>
+ <p>On our team’s ERP, I worked on conflicting reservations, how we show availability and the tests that check those rules. I use GitHub issues and pull requests to discuss changes with teammates.</p>
+ <a class="text-link" href="erp.html#contributions">My contributions to the ERP →</a></div>
+</section>
+<section class="wrap section" id="skills">
+ <h2>Technical skills</h2>
+ <div class="skill-grid">
+  <article><h3>Backend</h3><p>PHP · Laravel · SQL · Node.js</p></article>
+  <article><h3>Frontend</h3><p>Blade · JavaScript · React · TypeScript · HTML · CSS</p></article>
+  <article><h3>Testing and collaboration</h3><p>PHPUnit · Git · GitHub · Pull requests</p></article>
+ </div>
+</section>
+</main>
+<footer class="wrap footer"><a href="https://github.com/riyn07">GitHub ↗</a><a href="https://www.linkedin.com/in/javier-gonzalez-2a8b423a1/">LinkedIn ↗</a><a href="#main">Back to top ↑</a></footer>
+
+</body>
+</html>
