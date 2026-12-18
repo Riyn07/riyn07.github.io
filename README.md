@@ -24,7 +24,10 @@ Run `python -m http.server 8000` and open `http://localhost:8000`.
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/javier-gonzalez-2a8b423a1/)
+- [LinkedIn](https://www.linkedin.com/in/javier-gonzalez-dev/)
 - [GitHub](https://github.com/riyn07)
 
 All ERP screenshots contain fictitious data. No proprietary source code is included in this repository.
+
+
+The home pages include downloadable Spanish and English CVs in `assets/cv/`.

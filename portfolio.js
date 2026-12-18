@@ -1,6 +1,7 @@
 const language = document.getElementById('language');
 function syncSection() {
   const section = location.hash.slice(1);
+  if (!language) return;
   language.hash = document.getElementById(section) ? section : '';
 }
 syncSection();
@@ -35,9 +36,35 @@ if (canvas) {
     ctx.beginPath();
     for(const [x,y] of points) ctx.lineTo(x,y);
     ctx.closePath();
-    ctx.fillStyle='rgba(6,23,36,.14)';
+    ctx.fillStyle='rgba(16,17,14,.14)';
     ctx.fill();
-    ctx.strokeStyle='hsla('+(205-light*39)+',83%,'+(42+light*31)+'%,.9)';
+    ctx.strokeStyle='hsla(39,48%,'+(30+light*43)+'%,.9)';
     ctx.stroke();
   }
+}
+
+const form = document.getElementById('terminal-form');
+if (form) {
+  const input = document.getElementById('terminal-input');
+  const output = document.getElementById('terminal-output');
+  const es = document.documentElement.lang === 'es';
+  const sections = {projects:'projects',skills:'skills',about:'about'};
+  const write = (value) => {const p=document.createElement('p');p.textContent=value;output.append(p);};
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const command=input.value.trim().toLowerCase();input.value='';
+    if (!command) return;
+    if (command==='clear') {output.replaceChildren();return;}
+    write('riyn07@workbench:~$ '+command);
+    if (Object.hasOwn(sections,command)) {
+      write(es?'Abriendo sección…':'Opening section…');
+      location.hash=sections[command];
+    } else if(command==='help') write('help · projects · skills · about · contact · clear');
+    else if(command==='contact') {
+      const p=document.createElement('p');const a=document.createElement('a');a.href='https://www.linkedin.com/in/javier-gonzalez-dev/';a.textContent='LinkedIn ↗';p.append(a);output.append(p);
+    } else if(command==='exile') write(es?'El conocimiento es el mejor objeto que puedes equipar.':'Knowledge is the best item you can equip.');
+    else write(es?'Comando desconocido. Escribe help.':'Unknown command. Type help.');
+    while(output.children.length>40) output.firstElementChild.remove();
+    output.scrollTop=output.scrollHeight;
+  });
 }
