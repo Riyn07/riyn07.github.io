@@ -1,0 +1,9 @@
+.fc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.fc-grid article{border:1px solid var(--line);padding:22px;background:var(--panel)}
+.fc-grid article p{color:var(--muted);margin-bottom:0}
+.fc-architecture .arch-trigger{height:88px;min-height:88px}
+.fc-architecture .arch-trigger::after{display:none}
+.fc-architecture .arch-trigger[aria-pressed=true]{background:#d4b37b12;box-shadow:inset 0 0 0 1px var(--accent)}
+.fc-architecture .arch-fork{width:calc(50% + 12px)}
+.fc-architecture .arch-explanations{min-height:116px}
+@media(max-width:560px){.fc-grid{grid-template-columns:1fr}.fc-architecture .arch-fork{width:calc(50% + 5px)}.fc-architecture .arch-trigger{padding:8px;overflow-wrap:anywhere}}

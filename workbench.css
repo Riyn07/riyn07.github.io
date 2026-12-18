@@ -256,7 +256,7 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-seri
 .arch-trigger:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
 .arch-node:has(.arch-trigger[aria-expanded=true]),.arch-node:hover{border-color:var(--accent);}
 .arch-line{height:18px;}.arch-fork{height:24px;width:calc(50% + 12px);background-position:center 12px;}.arch-fork::before{height:12px;}.arch-fork::after{inset:12px 0 0;}
-.arch-branches{align-items:stretch;}.arch-branches .arch-trigger{height:100%;}
+.arch-branches{align-items:start;}.arch-branches .arch-trigger{height:auto;}
 .arch-explanations{max-width:680px;margin:12px auto 0;}.arch-description{border:1px solid var(--line);border-left:2px solid var(--accent);background:var(--panel);padding:16px;text-align:left;}.arch-description[hidden]{display:none;}.arch-description strong{color:var(--accent);}.arch-description p{margin:6px 0 0;color:var(--muted);}
 @media(max-width:560px){.arch-map{padding:12px;}.arch-node .arch-trigger{min-height:78px;padding:9px 16px 9px 8px;}.arch-trigger strong{font-size:13px;}.arch-trigger small{font-size:11px;}.arch-trigger::after{right:7px;}.arch-fork{width:calc(50% + 5px);}}
 
@@ -305,3 +305,16 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-seri
 .schematic.secret-active canvas{filter:drop-shadow(0 0 8px #d4b37b88)}
 @media(max-width:600px){.career-timeline .experience-card{padding:16px}.career-timeline .experience-card:not(:last-child) .status::before{left:-20px;height:calc(100% + 16px)}}
 @media(prefers-reduced-motion:reduce){.schematic.secret-active,.schematic.secret-active canvas{animation:none!important;transition:none!important}}
+
+.work.work-formacloud:after{content:none;display:none}
+.formacloud-cover{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;color:var(--accent);background:repeating-linear-gradient(135deg,#1d1c17 0 10px,#222019 10px 11px);text-decoration:none}
+.formacloud-cover span{font:clamp(16px,2vw,24px) var(--mono)}
+.formacloud-cover:hover{border-color:var(--accent);text-decoration:none}
+.work-formacloud .copy h3 a{color:inherit}
+
+.arch-branches{align-items:stretch;}
+.arch-branches .arch-node{display:flex;flex-direction:column;position:relative;border:0;background:transparent;}
+.arch-branches .arch-trigger{border:1px solid #776443;background:var(--panel);flex:none;}
+.arch-branches .arch-trigger[aria-expanded=true]{border-color:var(--accent);background:#d4b37b12;}
+.arch-branches .arch-description:not([hidden]){border:1px solid var(--accent);border-top:0;background:var(--panel);flex:none;}
+.arch-branches .arch-node::after{content:"";flex:1 0 0;align-self:center;width:1px;background:#776443;pointer-events:none;}
