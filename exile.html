@@ -1,28 +1,28 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Exile Workbench · Javier González</title>
-  <meta name="description" content="Exile Workbench personal project in development.">
-  <meta name="theme-color" content="#141411">
-  <link rel="alternate" hreflang="es" href="exile-es.html">
-  <link rel="stylesheet" href="workbench.css?v=3">
-  <link rel="icon" href="assets/icon.svg">
-  <script defer src="workbench.js?v=3"></script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Exile Workbench · Javier González</title>
+<meta content="Exile Workbench personal project in development." name="description"/>
+<meta content="#141411" name="theme-color"/>
+<link href="https://riyn07.github.io/exile-es.html" hreflang="es" rel="alternate"/>
+<link href="workbench.css?v=1.0.1" rel="stylesheet"/>
+<link href="assets/icon.svg" rel="icon"/>
+<script defer="" src="workbench.js?v=1.0.1"></script>
+<link href="https://riyn07.github.io/exile.html" rel="canonical"/><link href="https://riyn07.github.io/exile.html" hreflang="en" rel="alternate"/><link href="https://riyn07.github.io/exile.html" hreflang="x-default" rel="alternate"/><meta content="website" property="og:type"/><meta content="Exile Workbench · Javier González" property="og:title"/><meta content="Exile Workbench personal project in development." property="og:description"/><meta content="https://riyn07.github.io/exile.html" property="og:url"/><meta content="https://riyn07.github.io/assets/social-preview.png" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Javier González — Developer Workbench" property="og:image:alt"/><meta content="en_US" property="og:locale"/><meta content="es_ES" property="og:locale:alternate"/><meta content="summary_large_image" name="twitter:card"/></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap top-inner">
- <a class="brand" href="index.html"><span aria-hidden="true">&lt;/&gt;</span>riyn07</a>
- <nav aria-label="Main navigation">
-  <a href="index.html#projects">Projects</a>
-  <a href="index.html#about">About me</a>
-  <a class="nav-skills" href="index.html#skills">Skills</a>
- <a href="index.html#experience">Experience</a></nav>
- <div class="switch"><a hreflang="es" id="language" aria-label="Cambiar a español" href="exile-es.html"><span class="current">EN</span><span class="">ES</span></a></div>
+<a class="brand" href="index.html"><span aria-hidden="true">&lt;/&gt;</span>riyn07</a>
+<nav aria-label="Main navigation">
+<a href="index.html#projects">Projects</a>
+<a href="index.html#about">About me</a>
+<a class="nav-skills" href="index.html#skills">Skills</a>
+<a href="index.html#experience">Experience</a></nav>
+<div class="switch"><a aria-label="EN ES — Cambiar a español" href="exile-es.html" hreflang="es" id="language"><span class="current">EN</span><span class="">ES</span></a></div>
 </div></header>
-<main id="main"><section class="case-hero"><div class="wrap"><a class="back" href="index.html#projects">← All projects</a><p class="status wip">Personal project · In active development</p><h1>Exile Workbench</h1><p class="intro">Equipment comparison and character simulation for Path of Exile 2.</p><div class="tags"><span>React</span><span>TypeScript</span><span>Node.js</span></div></div></section><section class="wrap section"><h2>Project goals</h2><p>Help players evaluate equipment choices before spending in-game resources. The project is still under development; simulation accuracy and crafting rules are being validated.</p><div class="skill-grid"><article><h3>Quick Sim</h3><p>Character metrics and build import.</p></article><article><h3>Forge</h3><p>Item modifier validation and crafting planning.</p></article><article><h3>Top Gear</h3><p>Equipment candidate comparison.</p></article><article><h3>Passive Tree</h3><p>Interactive passive skill tree exploration.</p></article></div></section><section class="wrap section"><h2>Technical approach</h2><p>React and TypeScript for the interface, Node.js for data processing, versioned game data and comparison against Path of Building 2 as a reference.</p></section></main><footer class="wrap footer"><a href="https://github.com/riyn07">GitHub ↗</a><a href="https://www.linkedin.com/in/javier-gonzalez-dev/">LinkedIn ↗</a><a href="#main">Back to top ↑</a></footer>
-
+<main id="main"><section class="case-hero"><div class="wrap"><a class="back" href="index.html#projects">← All projects</a><p class="status wip">Personal project · In active development</p><h1>Exile Workbench</h1><p class="intro">Equipment comparison and character simulation for Path of Exile 2.</p><div class="tags"><span>React</span><span>TypeScript</span><span>Node.js</span></div></div></section><section class="wrap section"><h2>Project goals</h2><p>Help players evaluate equipment choices before spending in-game resources. The project is still under development; simulation accuracy and crafting rules are being validated.</p><div class="skill-grid"><article><h3>Quick Sim</h3><p>Character metrics and build import.</p></article><article><h3>Forge</h3><p>Item modifier validation and crafting planning.</p></article><article><h3>Top Gear</h3><p>Equipment candidate comparison.</p></article><article><h3>Passive Tree</h3><p>Interactive passive skill tree exploration.</p></article></div></section><section class="wrap section"><h2>Technical approach</h2><p>React and TypeScript for the interface, Node.js for data processing, versioned game data and comparison against Path of Building 2 as a reference.</p></section><div class="wrap"><section class="section arch-section" id="architecture"><h2>Application architecture</h2><p class="muted">Conceptual overview. Select a layer to explore its role.</p><div class="arch-map"><div class="arch-node arch-node-0"><button aria-controls="arch-description-0" aria-expanded="false" class="arch-trigger" type="button"><strong>Interface</strong><small>React / TypeScript</small></button><div class="arch-description" hidden="" id="arch-description-0"><p>Equipment and passive tree exploration.</p></div></div><div aria-hidden="true" class="arch-line"></div><div class="arch-node arch-node-1"><button aria-controls="arch-description-1" aria-expanded="false" class="arch-trigger" type="button"><strong>Processing</strong><small>Node.js</small></button><div class="arch-description" hidden="" id="arch-description-1"><p>Data processing for comparison tools.</p></div></div><div aria-hidden="true" class="arch-fork"></div><div class="arch-branches"><div class="arch-node arch-node-2"><button aria-controls="arch-description-2" aria-expanded="false" class="arch-trigger" type="button"><strong>Simulation and comparison</strong><small>Quick Sim / Top Gear</small></button><div class="arch-description" hidden="" id="arch-description-2"><p>Character and candidate evaluation; accuracy under validation.</p></div></div><div class="arch-node arch-node-3"><button aria-controls="arch-description-3" aria-expanded="false" class="arch-trigger" type="button"><strong>Equipment rules</strong><small>Forge</small></button><div class="arch-description" hidden="" id="arch-description-3"><p>Modifier validation and crafting planning under development.</p></div></div></div><div aria-hidden="true" class="arch-fork arch-join"></div><div class="arch-node arch-node-4"><button aria-controls="arch-description-4" aria-expanded="false" class="arch-trigger" type="button"><strong>Data and reference</strong><small>Game data / PoB2</small></button><div class="arch-description" hidden="" id="arch-description-4"><p>Versioned catalogs and comparison against Path of Building 2.</p></div></div></div></section><script>document.querySelectorAll('.arch-trigger').forEach(button => { button.addEventListener('click', () => { const wasOpen = button.getAttribute('aria-expanded') === 'true'; document.querySelectorAll('.arch-trigger').forEach(item => { item.setAttribute('aria-expanded', 'false'); document.getElementById(item.getAttribute('aria-controls')).hidden = true; }); if (!wasOpen) { button.setAttribute('aria-expanded', 'true'); document.getElementById(button.getAttribute('aria-controls')).hidden = false; } }); });</script></div></main><footer class="wrap footer"><a href="https://github.com/riyn07">GitHub ↗</a><a href="https://www.linkedin.com/in/javier-gonzalez-dev/">LinkedIn ↗</a><a href="#main">Back to top ↑</a></footer>
 </body>
 </html>

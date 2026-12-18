@@ -1,185 +1,184 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Javier González · ERP Consulting System</title>
-  <meta name="description" content="Explore the ERP project, my contributions and 31 screenshots with sample data.">
-  <meta name="theme-color" content="#141411">
-  <link rel="alternate" hreflang="es" href="erp-es.html">
-  <link rel="stylesheet" href="workbench.css?v=3">
-  <link rel="icon" href="assets/icon.svg">
-  <script defer src="workbench.js?v=3"></script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Javier González · ERP Consulting System</title>
+<meta content="Explore the ERP project, my contributions and 31 screenshots with sample data." name="description"/>
+<meta content="#141411" name="theme-color"/>
+<link href="https://riyn07.github.io/erp-es.html" hreflang="es" rel="alternate"/>
+<link href="workbench.css?v=1.0.1" rel="stylesheet"/>
+<link href="assets/icon.svg" rel="icon"/>
+<script defer="" src="workbench.js?v=1.0.1"></script>
+<link href="https://riyn07.github.io/erp.html" rel="canonical"/><link href="https://riyn07.github.io/erp.html" hreflang="en" rel="alternate"/><link href="https://riyn07.github.io/erp.html" hreflang="x-default" rel="alternate"/><meta content="website" property="og:type"/><meta content="Javier González · ERP Consulting System" property="og:title"/><meta content="Explore the ERP project, my contributions and 31 screenshots with sample data." property="og:description"/><meta content="https://riyn07.github.io/erp.html" property="og:url"/><meta content="https://riyn07.github.io/assets/social-preview.png" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Javier González — Developer Workbench" property="og:image:alt"/><meta content="en_US" property="og:locale"/><meta content="es_ES" property="og:locale:alternate"/><meta content="summary_large_image" name="twitter:card"/></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap top-inner">
- <a class="brand" href="index.html"><span aria-hidden="true">&lt;/&gt;</span>riyn07</a>
- <nav aria-label="Main navigation">
-  <a href="index.html#projects">Projects</a>
-  <a href="index.html#about">About me</a>
-  <a class="nav-skills" href="index.html#skills">Skills</a>
- </nav>
- <div class="switch"><a hreflang="es" id="language" aria-label="Cambiar a español" href="erp-es.html"><span class="current">EN</span><span class="">ES</span></a></div>
+<a class="brand" href="index.html"><span aria-hidden="true">&lt;/&gt;</span>riyn07</a>
+<nav aria-label="Main navigation">
+<a href="index.html#projects">Projects</a>
+<a href="index.html#about">About me</a>
+<a class="nav-skills" href="index.html#skills">Skills</a>
+</nav>
+<div class="switch"><a aria-label="EN ES — Cambiar a español" href="erp-es.html" hreflang="es" id="language"><span class="current">EN</span><span class="">ES</span></a></div>
 </div></header>
 <main id="main">
-
 <section class="case-hero"><div class="wrap">
- <a class="back" href="index.html#projects">← Projects</a>
- <p class="eyebrow accent">Full-stack contributor · Team project</p>
- <h1>ERP Consulting<br><span>System.</span></h1>
- <p class="intro">Our team built a web application for a consulting firm. It connects sales proposals, project tasks and the resources people need to do their work.</p>
- <div class="actions"><a class="btn primary" href="#gallery">View 31 screenshots ↓</a><a class="btn secondary" href="#contributions">My contributions</a></div>
+<a class="back" href="index.html#projects">← Projects</a>
+<p class="eyebrow accent">Full-stack contributor · Team project</p>
+<h1>ERP Consulting<br/><span>System.</span></h1>
+<p class="intro">Our team built a web application for a consulting firm. It connects sales proposals, project tasks and the resources people need to do their work.</p>
+<div class="actions"><a class="btn primary" href="#gallery">View 31 screenshots ↓</a><a class="btn secondary" href="#contributions">My contributions</a></div>
 </div></section>
 <div class="wrap">
- <div class="case-image"><img src="assets/screenshots/dashboard-overview.webp" alt="Dashboard with calendar and project indicators"><p>Spanish interface · Fictional demo data · Private source code</p></div>
- <section class="section bio"><h2>From task to reservation</h2>
- <div><p>A project lead requests laptops for a task. The warehouse team needs to know which units are available on those dates and how many still need to be purchased.</p>
- <p>The task links to its material requests. Logistics staff can check stock, review reservations and track deliveries and returns.</p></div></section>
- <section class="section" id="contributions"><h2>My contributions</h2>
- <div class="skill-grid">
- <article><h3>Resource availability</h3><p>I worked on stock checks, purchasing requests and conflicting room reservations.</p></article>
- <article><h3>Finding records</h3><p>I improved global search, project navigation and the filters used in shared tables.</p></article>
- <article><h3>Access and testing</h3><p>I reviewed what each role could access and wrote regression tests with PHPUnit.</p></article>
- </div></section>
- <section class="section"><h2>Application architecture</h2>
- <div class="architecture"><a href="assets/architecture.svg"><img src="assets/architecture.svg" alt="Conceptual diagram showing a Blade and JavaScript interface, Laravel services and a relational database"></a></div></section>
- <section class="section" id="gallery"><h2>Screenshot gallery</h2>
- <div class="filters" role="group" aria-label="Filter screenshots"><button class="filter" data-filter="all" aria-pressed="true">All</button><button class="filter" data-filter="0" aria-pressed="false">Overview</button><button class="filter" data-filter="1" aria-pressed="false">Sales</button><button class="filter" data-filter="2" aria-pressed="false">Projects</button><button class="filter" data-filter="3" aria-pressed="false">Logistics</button><button class="filter" data-filter="4" aria-pressed="false">Administration</button></div>
- <p id="count" class="muted small" aria-live="polite">31 screenshots</p>
- <div class="gallery"><figure class="shot" data-group="0">
-  <a class="shot-link" href="assets/screenshots/login-screen.webp" data-title="Sign-in screen"><img src="assets/screenshots/login-screen.webp" alt="Sign-in screen" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Sign-in screen</h3><p>Branded sign-in interface for the internal application.</p></figcaption>
+<div class="case-image"><img alt="Dashboard with calendar and project indicators" decoding="async" height="946" src="assets/screenshots/dashboard-overview.webp" width="1890" srcset="assets/screenshots/dashboard-overview-400w.webp 400w, assets/screenshots/dashboard-overview-800w.webp 800w, assets/screenshots/dashboard-overview-1200w.webp 1200w, assets/screenshots/dashboard-overview.webp 1890w" sizes="(max-width: 1200px) 90vw, 1110px"/><p>Spanish interface · Fictional demo data · Private source code</p></div>
+<section class="section bio"><h2>From task to reservation</h2>
+<div><p>A project lead requests laptops for a task. The warehouse team needs to know which units are available on those dates and how many still need to be purchased.</p>
+<p>The task links to its material requests. Logistics staff can check stock, review reservations and track deliveries and returns.</p></div></section>
+<section class="section" id="contributions"><h2>My contributions</h2>
+<div class="skill-grid">
+<article><h3>Resource availability</h3><p>I worked on stock checks, purchasing requests and conflicting room reservations.</p></article>
+<article><h3>Finding records</h3><p>I improved global search, project navigation and the filters used in shared tables.</p></article>
+<article><h3>Access and testing</h3><p>I reviewed what each role could access and wrote regression tests with PHPUnit.</p></article>
+</div></section>
+<section class="section arch-section" id="architecture"><h2>Application architecture</h2><p class="muted">Conceptual overview. Select a layer to explore its role.</p><div class="arch-map"><div class="arch-node arch-node-0"><button aria-controls="arch-description-0" aria-expanded="false" class="arch-trigger" type="button"><strong>User interface</strong><small>Blade / JavaScript</small></button><div class="arch-description" hidden="" id="arch-description-0"><p>Views, forms and module navigation.</p></div></div><div aria-hidden="true" class="arch-line"></div><div class="arch-node arch-node-1"><button aria-controls="arch-description-1" aria-expanded="false" class="arch-trigger" type="button"><strong>Application</strong><small>Laravel / PHP</small></button><div class="arch-description" hidden="" id="arch-description-1"><p>Controllers and request validation.</p></div></div><div aria-hidden="true" class="arch-fork"></div><div class="arch-branches"><div class="arch-node arch-node-2"><button aria-controls="arch-description-2" aria-expanded="false" class="arch-trigger" type="button"><strong>Business rules</strong><small>Services</small></button><div class="arch-description" hidden="" id="arch-description-2"><p>Project, logistics and reservation services.</p></div></div><div class="arch-node arch-node-3"><button aria-controls="arch-description-3" aria-expanded="false" class="arch-trigger" type="button"><strong>Access control</strong><small>Roles / Permissions</small></button><div class="arch-description" hidden="" id="arch-description-3"><p>Operation restrictions based on permissions.</p></div></div></div><div aria-hidden="true" class="arch-fork arch-join"></div><div class="arch-node arch-node-4"><button aria-controls="arch-description-4" aria-expanded="false" class="arch-trigger" type="button"><strong>Persistence</strong><small>Eloquent / SQL</small></button><div class="arch-description" hidden="" id="arch-description-4"><p>Models and relational database queries.</p></div></div></div></section><script>document.querySelectorAll('.arch-trigger').forEach(button => { button.addEventListener('click', () => { const wasOpen = button.getAttribute('aria-expanded') === 'true'; document.querySelectorAll('.arch-trigger').forEach(item => { item.setAttribute('aria-expanded', 'false'); document.getElementById(item.getAttribute('aria-controls')).hidden = true; }); if (!wasOpen) { button.setAttribute('aria-expanded', 'true'); document.getElementById(button.getAttribute('aria-controls')).hidden = false; } }); });</script>
+<section class="section" id="gallery"><h2>Screenshot gallery</h2>
+<div aria-label="Filter screenshots" class="filters" role="group"><button aria-pressed="true" class="filter" data-filter="all">All</button><button aria-pressed="false" class="filter" data-filter="0">Overview</button><button aria-pressed="false" class="filter" data-filter="1">Sales</button><button aria-pressed="false" class="filter" data-filter="2">Projects</button><button aria-pressed="false" class="filter" data-filter="3">Logistics</button><button aria-pressed="false" class="filter" data-filter="4">Administration</button></div>
+<p aria-live="polite" class="muted small" id="count">31 screenshots</p>
+<div class="gallery"><figure class="shot" data-group="0">
+<a class="shot-link" data-title="Sign-in screen" href="assets/screenshots/login-screen.webp"><img alt="Sign-in screen" decoding="async" height="937" loading="lazy" src="assets/screenshots/login-screen.webp" width="1900" srcset="assets/screenshots/login-screen-400w.webp 400w, assets/screenshots/login-screen-800w.webp 800w, assets/screenshots/login-screen.webp 1900w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Sign-in screen</h3><p>Branded sign-in interface for the internal application.</p></figcaption>
 </figure>
 <figure class="shot" data-group="0">
-  <a class="shot-link" href="assets/screenshots/dashboard-overview.webp" data-title="Operations dashboard"><img src="assets/screenshots/dashboard-overview.webp" alt="Operations dashboard" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Operations dashboard</h3><p>Overview of project activity, pending work, commercial indicators and the operational calendar.</p></figcaption>
+<a class="shot-link" data-title="Operations dashboard" href="assets/screenshots/dashboard-overview.webp"><img alt="Operations dashboard" decoding="async" height="946" loading="lazy" src="assets/screenshots/dashboard-overview.webp" width="1890" srcset="assets/screenshots/dashboard-overview-400w.webp 400w, assets/screenshots/dashboard-overview-800w.webp 800w, assets/screenshots/dashboard-overview.webp 1890w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Operations dashboard</h3><p>Overview of project activity, pending work, commercial indicators and the operational calendar.</p></figcaption>
 </figure>
 <figure class="shot" data-group="1">
-  <a class="shot-link" href="assets/screenshots/companies-directory.webp" data-title="Company directory"><img src="assets/screenshots/companies-directory.webp" alt="Company directory" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Company directory</h3><p>Searchable directory of clients, suppliers and collaborators with company cards.</p></figcaption>
+<a class="shot-link" data-title="Company directory" href="assets/screenshots/companies-directory.webp"><img alt="Company directory" decoding="async" height="938" loading="lazy" src="assets/screenshots/companies-directory.webp" width="1887" srcset="assets/screenshots/companies-directory-400w.webp 400w, assets/screenshots/companies-directory-800w.webp 800w, assets/screenshots/companies-directory.webp 1887w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Company directory</h3><p>Searchable directory of clients, suppliers and collaborators with company cards.</p></figcaption>
 </figure>
 <figure class="shot" data-group="1">
-  <a class="shot-link" href="assets/screenshots/commercial-proposals.webp" data-title="Commercial proposals"><img src="assets/screenshots/commercial-proposals.webp" alt="Commercial proposals" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Commercial proposals</h3><p>Proposal status, recipients, validity, revision and quoted amounts.</p></figcaption>
+<a class="shot-link" data-title="Commercial proposals" href="assets/screenshots/commercial-proposals.webp"><img alt="Commercial proposals" decoding="async" height="945" loading="lazy" src="assets/screenshots/commercial-proposals.webp" width="1895" srcset="assets/screenshots/commercial-proposals-400w.webp 400w, assets/screenshots/commercial-proposals-800w.webp 800w, assets/screenshots/commercial-proposals.webp 1895w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Commercial proposals</h3><p>Proposal status, recipients, validity, revision and quoted amounts.</p></figcaption>
 </figure>
 <figure class="shot" data-group="1">
-  <a class="shot-link" href="assets/screenshots/proposal-general.webp" data-title="Proposal wizard — general information"><img src="assets/screenshots/proposal-general.webp" alt="Proposal wizard — general information" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Proposal wizard — general information</h3><p>First step of a guided proposal creation workflow.</p></figcaption>
+<a class="shot-link" data-title="Proposal wizard — general information" href="assets/screenshots/proposal-general.webp"><img alt="Proposal wizard — general information" decoding="async" height="944" loading="lazy" src="assets/screenshots/proposal-general.webp" width="1892" srcset="assets/screenshots/proposal-general-400w.webp 400w, assets/screenshots/proposal-general-800w.webp 800w, assets/screenshots/proposal-general.webp 1892w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Proposal wizard — general information</h3><p>First step of a guided proposal creation workflow.</p></figcaption>
 </figure>
 <figure class="shot" data-group="1">
-  <a class="shot-link" href="assets/screenshots/proposal-recipients.webp" data-title="Proposal wizard — recipients"><img src="assets/screenshots/proposal-recipients.webp" alt="Proposal wizard — recipients" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Proposal wizard — recipients</h3><p>Recipient selection before budget preparation.</p></figcaption>
+<a class="shot-link" data-title="Proposal wizard — recipients" href="assets/screenshots/proposal-recipients.webp"><img alt="Proposal wizard — recipients" decoding="async" height="941" loading="lazy" src="assets/screenshots/proposal-recipients.webp" width="1905" srcset="assets/screenshots/proposal-recipients-400w.webp 400w, assets/screenshots/proposal-recipients-800w.webp 800w, assets/screenshots/proposal-recipients.webp 1905w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Proposal wizard — recipients</h3><p>Recipient selection before budget preparation.</p></figcaption>
 </figure>
 <figure class="shot" data-group="1">
-  <a class="shot-link" href="assets/screenshots/proposal-budget.webp" data-title="Proposal wizard — budget"><img src="assets/screenshots/proposal-budget.webp" alt="Proposal wizard — budget" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Proposal wizard — budget</h3><p>Service catalog, tax settings and grouped budget items.</p></figcaption>
+<a class="shot-link" data-title="Proposal wizard — budget" href="assets/screenshots/proposal-budget.webp"><img alt="Proposal wizard — budget" decoding="async" height="942" loading="lazy" src="assets/screenshots/proposal-budget.webp" width="1887" srcset="assets/screenshots/proposal-budget-400w.webp 400w, assets/screenshots/proposal-budget-800w.webp 800w, assets/screenshots/proposal-budget.webp 1887w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Proposal wizard — budget</h3><p>Service catalog, tax settings and grouped budget items.</p></figcaption>
 </figure>
 <figure class="shot" data-group="1">
-  <a class="shot-link" href="assets/screenshots/service-engagement.webp" data-title="Service engagement"><img src="assets/screenshots/service-engagement.webp" alt="Service engagement" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Service engagement</h3><p>Accepted commercial agreement with associated projects, tasks and economic terms.</p></figcaption>
+<a class="shot-link" data-title="Service engagement" href="assets/screenshots/service-engagement.webp"><img alt="Service engagement" decoding="async" height="935" loading="lazy" src="assets/screenshots/service-engagement.webp" width="1890" srcset="assets/screenshots/service-engagement-400w.webp 400w, assets/screenshots/service-engagement-800w.webp 800w, assets/screenshots/service-engagement.webp 1890w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Service engagement</h3><p>Accepted commercial agreement with associated projects, tasks and economic terms.</p></figcaption>
 </figure>
 <figure class="shot" data-group="2">
-  <a class="shot-link" href="assets/screenshots/projects-list.webp" data-title="Project portfolio"><img src="assets/screenshots/projects-list.webp" alt="Project portfolio" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Project portfolio</h3><p>Search, status indicators, ownership and progress across projects.</p></figcaption>
+<a class="shot-link" data-title="Project portfolio" href="assets/screenshots/projects-list.webp"><img alt="Project portfolio" decoding="async" height="939" loading="lazy" src="assets/screenshots/projects-list.webp" width="1886" srcset="assets/screenshots/projects-list-400w.webp 400w, assets/screenshots/projects-list-800w.webp 800w, assets/screenshots/projects-list.webp 1886w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Project portfolio</h3><p>Search, status indicators, ownership and progress across projects.</p></figcaption>
 </figure>
 <figure class="shot" data-group="2">
-  <a class="shot-link" href="assets/screenshots/project-overview.webp" data-title="Project overview"><img src="assets/screenshots/project-overview.webp" alt="Project overview" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Project overview</h3><p>Project details, budget, progress, deadline and execution summary.</p></figcaption>
+<a class="shot-link" data-title="Project overview" href="assets/screenshots/project-overview.webp"><img alt="Project overview" decoding="async" height="938" loading="lazy" src="assets/screenshots/project-overview.webp" width="1881" srcset="assets/screenshots/project-overview-400w.webp 400w, assets/screenshots/project-overview-800w.webp 800w, assets/screenshots/project-overview.webp 1881w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Project overview</h3><p>Project details, budget, progress, deadline and execution summary.</p></figcaption>
 </figure>
 <figure class="shot" data-group="2">
-  <a class="shot-link" href="assets/screenshots/project-planning.webp" data-title="Project planning"><img src="assets/screenshots/project-planning.webp" alt="Project planning" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Project planning</h3><p>Timeline-based work planning with filters for responsibility, department and status.</p></figcaption>
+<a class="shot-link" data-title="Project planning" href="assets/screenshots/project-planning.webp"><img alt="Project planning" decoding="async" height="946" loading="lazy" src="assets/screenshots/project-planning.webp" width="1891" srcset="assets/screenshots/project-planning-400w.webp 400w, assets/screenshots/project-planning-800w.webp 800w, assets/screenshots/project-planning.webp 1891w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Project planning</h3><p>Timeline-based work planning with filters for responsibility, department and status.</p></figcaption>
 </figure>
 <figure class="shot" data-group="2">
-  <a class="shot-link" href="assets/screenshots/project-departments.webp" data-title="Department assignments"><img src="assets/screenshots/project-departments.webp" alt="Department assignments" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Department assignments</h3><p>Departments and responsibilities associated with a project.</p></figcaption>
+<a class="shot-link" data-title="Department assignments" href="assets/screenshots/project-departments.webp"><img alt="Department assignments" decoding="async" height="941" loading="lazy" src="assets/screenshots/project-departments.webp" width="1902" srcset="assets/screenshots/project-departments-400w.webp 400w, assets/screenshots/project-departments-800w.webp 800w, assets/screenshots/project-departments.webp 1902w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Department assignments</h3><p>Departments and responsibilities associated with a project.</p></figcaption>
 </figure>
 <figure class="shot" data-group="2">
-  <a class="shot-link" href="assets/screenshots/project-team.webp" data-title="Team assignments"><img src="assets/screenshots/project-team.webp" alt="Team assignments" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Team assignments</h3><p>Project team members and role assignments.</p></figcaption>
+<a class="shot-link" data-title="Team assignments" href="assets/screenshots/project-team.webp"><img alt="Team assignments" decoding="async" height="947" loading="lazy" src="assets/screenshots/project-team.webp" width="1909" srcset="assets/screenshots/project-team-400w.webp 400w, assets/screenshots/project-team-800w.webp 800w, assets/screenshots/project-team.webp 1909w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Team assignments</h3><p>Project team members and role assignments.</p></figcaption>
 </figure>
 <figure class="shot" data-group="2">
-  <a class="shot-link" href="assets/screenshots/project-activity.webp" data-title="Project activity"><img src="assets/screenshots/project-activity.webp" alt="Project activity" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Project activity</h3><p>History of changes to project status, progress and completion date.</p></figcaption>
+<a class="shot-link" data-title="Project activity" href="assets/screenshots/project-activity.webp"><img alt="Project activity" decoding="async" height="942" loading="lazy" src="assets/screenshots/project-activity.webp" width="1899" srcset="assets/screenshots/project-activity-400w.webp 400w, assets/screenshots/project-activity-800w.webp 800w, assets/screenshots/project-activity.webp 1899w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Project activity</h3><p>History of changes to project status, progress and completion date.</p></figcaption>
 </figure>
 <figure class="shot" data-group="2">
-  <a class="shot-link" href="assets/screenshots/project-types.webp" data-title="Project type catalog"><img src="assets/screenshots/project-types.webp" alt="Project type catalog" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Project type catalog</h3><p>Configurable service and project classifications.</p></figcaption>
+<a class="shot-link" data-title="Project type catalog" href="assets/screenshots/project-types.webp"><img alt="Project type catalog" decoding="async" height="940" loading="lazy" src="assets/screenshots/project-types.webp" width="1902" srcset="assets/screenshots/project-types-400w.webp 400w, assets/screenshots/project-types-800w.webp 800w, assets/screenshots/project-types.webp 1902w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Project type catalog</h3><p>Configurable service and project classifications.</p></figcaption>
 </figure>
 <figure class="shot" data-group="2">
-  <a class="shot-link" href="assets/screenshots/work-center.webp" data-title="Work center"><img src="assets/screenshots/work-center.webp" alt="Work center" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Work center</h3><p>Three-column workspace for projects, tasks and contextual task details.</p></figcaption>
+<a class="shot-link" data-title="Work center" href="assets/screenshots/work-center.webp"><img alt="Work center" decoding="async" height="942" loading="lazy" src="assets/screenshots/work-center.webp" width="1887" srcset="assets/screenshots/work-center-400w.webp 400w, assets/screenshots/work-center-800w.webp 800w, assets/screenshots/work-center.webp 1887w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Work center</h3><p>Three-column workspace for projects, tasks and contextual task details.</p></figcaption>
 </figure>
 <figure class="shot" data-group="2">
-  <a class="shot-link" href="assets/screenshots/work-planning.webp" data-title="Task planning"><img src="assets/screenshots/work-planning.webp" alt="Task planning" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Task planning</h3><p>Inline task status, priority, owner and department controls.</p></figcaption>
+<a class="shot-link" data-title="Task planning" href="assets/screenshots/work-planning.webp"><img alt="Task planning" decoding="async" height="946" loading="lazy" src="assets/screenshots/work-planning.webp" width="1888" srcset="assets/screenshots/work-planning-400w.webp 400w, assets/screenshots/work-planning-800w.webp 800w, assets/screenshots/work-planning.webp 1888w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Task planning</h3><p>Inline task status, priority, owner and department controls.</p></figcaption>
 </figure>
 <figure class="shot" data-group="2">
-  <a class="shot-link" href="assets/screenshots/work-materials.webp" data-title="Task material requirements"><img src="assets/screenshots/work-materials.webp" alt="Task material requirements" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Task material requirements</h3><p>Material requirements, requests and reservation tracking within the task.</p></figcaption>
+<a class="shot-link" data-title="Task material requirements" href="assets/screenshots/work-materials.webp"><img alt="Task material requirements" decoding="async" height="942" loading="lazy" src="assets/screenshots/work-materials.webp" width="1884" srcset="assets/screenshots/work-materials-400w.webp 400w, assets/screenshots/work-materials-800w.webp 800w, assets/screenshots/work-materials.webp 1884w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Task material requirements</h3><p>Material requirements, requests and reservation tracking within the task.</p></figcaption>
 </figure>
 <figure class="shot" data-group="2">
-  <a class="shot-link" href="assets/screenshots/work-spaces.webp" data-title="Task space requirements"><img src="assets/screenshots/work-spaces.webp" alt="Task space requirements" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Task space requirements</h3><p>Space requirements and room request tracking within the task.</p></figcaption>
+<a class="shot-link" data-title="Task space requirements" href="assets/screenshots/work-spaces.webp"><img alt="Task space requirements" decoding="async" height="945" loading="lazy" src="assets/screenshots/work-spaces.webp" width="1890" srcset="assets/screenshots/work-spaces-400w.webp 400w, assets/screenshots/work-spaces-800w.webp 800w, assets/screenshots/work-spaces.webp 1890w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Task space requirements</h3><p>Space requirements and room request tracking within the task.</p></figcaption>
 </figure>
 <figure class="shot" data-group="3">
-  <a class="shot-link" href="assets/screenshots/logistics-overview.webp" data-title="Logistics operations center"><img src="assets/screenshots/logistics-overview.webp" alt="Logistics operations center" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Logistics operations center</h3><p>Operational queues for requests, deliveries, returns, purchasing and maintenance.</p></figcaption>
+<a class="shot-link" data-title="Logistics operations center" href="assets/screenshots/logistics-overview.webp"><img alt="Logistics operations center" decoding="async" height="938" loading="lazy" src="assets/screenshots/logistics-overview.webp" width="1890" srcset="assets/screenshots/logistics-overview-400w.webp 400w, assets/screenshots/logistics-overview-800w.webp 800w, assets/screenshots/logistics-overview.webp 1890w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Logistics operations center</h3><p>Operational queues for requests, deliveries, returns, purchasing and maintenance.</p></figcaption>
 </figure>
 <figure class="shot" data-group="3">
-  <a class="shot-link" href="assets/screenshots/inventory-management.webp" data-title="Inventory management"><img src="assets/screenshots/inventory-management.webp" alt="Inventory management" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Inventory management</h3><p>Warehouse stock, serviceable units, resource filters and reservation actions.</p></figcaption>
+<a class="shot-link" data-title="Inventory management" href="assets/screenshots/inventory-management.webp"><img alt="Inventory management" decoding="async" height="945" loading="lazy" src="assets/screenshots/inventory-management.webp" width="1886" srcset="assets/screenshots/inventory-management-400w.webp 400w, assets/screenshots/inventory-management-800w.webp 800w, assets/screenshots/inventory-management.webp 1886w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Inventory management</h3><p>Warehouse stock, serviceable units, resource filters and reservation actions.</p></figcaption>
 </figure>
 <figure class="shot" data-group="3">
-  <a class="shot-link" href="assets/screenshots/material-reservations.webp" data-title="Material reservations"><img src="assets/screenshots/material-reservations.webp" alt="Material reservations" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Material reservations</h3><p>Reserved, delivered and returned units, linked to projects and tasks.</p></figcaption>
+<a class="shot-link" data-title="Material reservations" href="assets/screenshots/material-reservations.webp"><img alt="Material reservations" decoding="async" height="942" loading="lazy" src="assets/screenshots/material-reservations.webp" width="1886" srcset="assets/screenshots/material-reservations-400w.webp 400w, assets/screenshots/material-reservations-800w.webp 800w, assets/screenshots/material-reservations.webp 1886w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Material reservations</h3><p>Reserved, delivered and returned units, linked to projects and tasks.</p></figcaption>
 </figure>
 <figure class="shot" data-group="3">
-  <a class="shot-link" href="assets/screenshots/purchasing-workflow.webp" data-title="Purchasing workflow"><img src="assets/screenshots/purchasing-workflow.webp" alt="Purchasing workflow" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Purchasing workflow</h3><p>Approved requirements awaiting procurement, with priority and pending quantities.</p></figcaption>
+<a class="shot-link" data-title="Purchasing workflow" href="assets/screenshots/purchasing-workflow.webp"><img alt="Purchasing workflow" decoding="async" height="942" loading="lazy" src="assets/screenshots/purchasing-workflow.webp" width="1905" srcset="assets/screenshots/purchasing-workflow-400w.webp 400w, assets/screenshots/purchasing-workflow-800w.webp 800w, assets/screenshots/purchasing-workflow.webp 1905w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Purchasing workflow</h3><p>Approved requirements awaiting procurement, with priority and pending quantities.</p></figcaption>
 </figure>
 <figure class="shot" data-group="3">
-  <a class="shot-link" href="assets/screenshots/maintenance-incidents.webp" data-title="Maintenance and incidents"><img src="assets/screenshots/maintenance-incidents.webp" alt="Maintenance and incidents" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Maintenance and incidents</h3><p>Resource incidents, blocked units and review deadlines.</p></figcaption>
+<a class="shot-link" data-title="Maintenance and incidents" href="assets/screenshots/maintenance-incidents.webp"><img alt="Maintenance and incidents" decoding="async" height="939" loading="lazy" src="assets/screenshots/maintenance-incidents.webp" width="1906" srcset="assets/screenshots/maintenance-incidents-400w.webp 400w, assets/screenshots/maintenance-incidents-800w.webp 800w, assets/screenshots/maintenance-incidents.webp 1906w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Maintenance and incidents</h3><p>Resource incidents, blocked units and review deadlines.</p></figcaption>
 </figure>
 <figure class="shot" data-group="3">
-  <a class="shot-link" href="assets/screenshots/logistics-request-panel.webp" data-title="Logistics request side panel"><img src="assets/screenshots/logistics-request-panel.webp" alt="Logistics request side panel" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Logistics request side panel</h3><p>Contextual form for service requests, priorities and task associations.</p></figcaption>
+<a class="shot-link" data-title="Logistics request side panel" href="assets/screenshots/logistics-request-panel.webp"><img alt="Logistics request side panel" decoding="async" height="940" loading="lazy" src="assets/screenshots/logistics-request-panel.webp" width="1912" srcset="assets/screenshots/logistics-request-panel-400w.webp 400w, assets/screenshots/logistics-request-panel-800w.webp 800w, assets/screenshots/logistics-request-panel.webp 1912w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Logistics request side panel</h3><p>Contextual form for service requests, priorities and task associations.</p></figcaption>
 </figure>
 <figure class="shot" data-group="4">
-  <a class="shot-link" href="assets/screenshots/global-navigation.webp" data-title="Global navigation"><img src="assets/screenshots/global-navigation.webp" alt="Global navigation" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Global navigation</h3><p>Keyboard-friendly command palette with categorized shortcuts.</p></figcaption>
+<a class="shot-link" data-title="Global navigation" href="assets/screenshots/global-navigation.webp"><img alt="Global navigation" decoding="async" height="944" loading="lazy" src="assets/screenshots/global-navigation.webp" width="1885" srcset="assets/screenshots/global-navigation-400w.webp 400w, assets/screenshots/global-navigation-800w.webp 800w, assets/screenshots/global-navigation.webp 1885w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Global navigation</h3><p>Keyboard-friendly command palette with categorized shortcuts.</p></figcaption>
 </figure>
 <figure class="shot" data-group="4">
-  <a class="shot-link" href="assets/screenshots/global-search.webp" data-title="Global search"><img src="assets/screenshots/global-search.webp" alt="Global search" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Global search</h3><p>Search results spanning navigation and commercial records.</p></figcaption>
+<a class="shot-link" data-title="Global search" href="assets/screenshots/global-search.webp"><img alt="Global search" decoding="async" height="943" loading="lazy" src="assets/screenshots/global-search.webp" width="1885" srcset="assets/screenshots/global-search-400w.webp 400w, assets/screenshots/global-search-800w.webp 800w, assets/screenshots/global-search.webp 1885w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Global search</h3><p>Search results spanning navigation and commercial records.</p></figcaption>
 </figure>
 <figure class="shot" data-group="4">
-  <a class="shot-link" href="assets/screenshots/dark-mode.webp" data-title="Dark appearance"><img src="assets/screenshots/dark-mode.webp" alt="Dark appearance" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Dark appearance</h3><p>Commercial proposal list in the alternative dark theme.</p></figcaption>
+<a class="shot-link" data-title="Dark appearance" href="assets/screenshots/dark-mode.webp"><img alt="Dark appearance" decoding="async" height="946" loading="lazy" src="assets/screenshots/dark-mode.webp" width="1878" srcset="assets/screenshots/dark-mode-400w.webp 400w, assets/screenshots/dark-mode-800w.webp 800w, assets/screenshots/dark-mode.webp 1878w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Dark appearance</h3><p>Commercial proposal list in the alternative dark theme.</p></figcaption>
 </figure>
 <figure class="shot" data-group="4">
-  <a class="shot-link" href="assets/screenshots/roles-permissions.webp" data-title="Roles and permissions"><img src="assets/screenshots/roles-permissions.webp" alt="Roles and permissions" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Roles and permissions</h3><p>Role administration, protected roles and assigned account counts.</p></figcaption>
+<a class="shot-link" data-title="Roles and permissions" href="assets/screenshots/roles-permissions.webp"><img alt="Roles and permissions" decoding="async" height="946" loading="lazy" src="assets/screenshots/roles-permissions.webp" width="1907" srcset="assets/screenshots/roles-permissions-400w.webp 400w, assets/screenshots/roles-permissions-800w.webp 800w, assets/screenshots/roles-permissions.webp 1907w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Roles and permissions</h3><p>Role administration, protected roles and assigned account counts.</p></figcaption>
 </figure>
 <figure class="shot" data-group="4">
-  <a class="shot-link" href="assets/screenshots/user-management.webp" data-title="User management"><img src="assets/screenshots/user-management.webp" alt="User management" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>User management</h3><p>Account directory with role, status and responsibility controls.</p></figcaption>
+<a class="shot-link" data-title="User management" href="assets/screenshots/user-management.webp"><img alt="User management" decoding="async" height="938" loading="lazy" src="assets/screenshots/user-management.webp" width="1892" srcset="assets/screenshots/user-management-400w.webp 400w, assets/screenshots/user-management-800w.webp 800w, assets/screenshots/user-management.webp 1892w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>User management</h3><p>Account directory with role, status and responsibility controls.</p></figcaption>
 </figure>
 <figure class="shot" data-group="4">
-  <a class="shot-link" href="assets/screenshots/audit-log.webp" data-title="Activity audit log"><img src="assets/screenshots/audit-log.webp" alt="Activity audit log" loading="lazy" width="1740" height="864"><span class="zoom" aria-hidden="true">↗</span></a>
-  <figcaption><h3>Activity audit log</h3><p>Filterable record of user actions and changes across modules.</p></figcaption>
+<a class="shot-link" data-title="Activity audit log" href="assets/screenshots/audit-log.webp"><img alt="Activity audit log" decoding="async" height="945" loading="lazy" src="assets/screenshots/audit-log.webp" width="1895" srcset="assets/screenshots/audit-log-400w.webp 400w, assets/screenshots/audit-log-800w.webp 800w, assets/screenshots/audit-log.webp 1895w" sizes="(max-width: 850px) 90vw, 560px"/><span aria-hidden="true" class="zoom">↗</span></a>
+<figcaption><h3>Activity audit log</h3><p>Filterable record of user actions and changes across modules.</p></figcaption>
 </figure>
 </div></section>
 </div>
-<dialog id="lightbox" aria-labelledby="light-title">
- <div class="dialog-head"><h2 id="light-title">Screenshot</h2><button class="close" aria-label="Close">×</button></div>
- <a id="original" target="_blank" rel="noopener" title="Open full size"><img id="light-image" alt=""></a>
- <div class="dialog-controls"><button id="prev">← Previous</button><span id="position" aria-live="polite"></span><button id="next">Next →</button></div>
+<dialog aria-labelledby="light-title" id="lightbox">
+<div class="dialog-head"><h2 id="light-title">Screenshot</h2><button aria-label="Close" class="close">×</button></div>
+<a id="original" rel="noopener noreferrer" target="_blank" title="Open full size"><img alt="" id="light-image"/></a>
+<div class="dialog-controls"><button id="prev">← Previous</button><span aria-live="polite" id="position"></span><button id="next">Next →</button></div>
 </dialog>
 </main>
 <footer class="wrap footer"><a href="https://github.com/riyn07">GitHub ↗</a><a href="https://www.linkedin.com/in/javier-gonzalez-dev/">LinkedIn ↗</a><a href="#main">Back to top ↑</a></footer>
-<script src="gallery.js" defer></script>
+<script defer="" src="gallery.js"></script>
 </body>
 </html>
