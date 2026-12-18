@@ -30,7 +30,15 @@ if (canvas) {
     }
     bands.push({depth:center[2],points});
   }
-  ctx.lineWidth=1.65;
+  const all = bands.flatMap(b => b.points);
+  const xs = all.map(p => p[0]), ys = all.map(p => p[1]);
+  const minX = Math.min(...xs), maxX = Math.max(...xs);
+  const minY = Math.min(...ys), maxY = Math.max(...ys);
+  const scale = Math.min(canvas.width * .88 / (maxX-minX), canvas.height * .88 / (maxY-minY));
+  ctx.translate(canvas.width/2, canvas.height/2);
+  ctx.scale(scale, scale);
+  ctx.translate(-(minX+maxX)/2, -(minY+maxY)/2);
+  ctx.lineWidth=1.65/scale;
   for (const {depth,points} of bands.sort((a,b)=>a.depth-b.depth)) {
     const light=(depth+1.18)/2.36;
     ctx.beginPath();
