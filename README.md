@@ -1,7 +1,7 @@
-# Javier González · riyn07
+# Javier González — Portfolio
 
-Bilingual portfolio for GitHub Pages. Open index.html locally to preview the English homepage, or es.html for Spanish. Each version links to the corresponding ERP case study. Both share the same 31 demonstration screenshots.
+Bilingual static portfolio for GitHub Pages. English: `index.html`; Spanish: `es.html`. ERP and Exile Workbench case studies are available in both languages.
 
-To update the existing GitHub Pages repository, copy the contents of this folder into its publishing root, keeping the assets directory in place. No build step is required.
+Serve locally with `python -m http.server 8000`.
 
-The ERP was developed as a team project. The screenshots use fictional data. Its source code remains private. Exile Workbench is a personal project in development.
+ERP screenshots contain fictitious data. Exile Workbench is in active development.

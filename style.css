@@ -185,3 +185,13 @@ body:has(dialog[open]){overflow:hidden}
  nav{gap:10px;font-size:13px}.brand span{display:none}.hero .actions{gap:7px}.hero .btn{padding-inline:8px}.switch span{padding:5px}
  .footer{font-size:12px}.intro{font-size:15px}
 }
+
+.availability{font-size:14px;color:var(--accent);margin:18px 0 0}
+.experience-card,.credential{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:26px}
+.experience-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 30px;margin-top:22px}
+.experience-grid p{margin:0;padding-left:15px;border-left:2px solid var(--accent);color:var(--muted)}
+.group-title{margin:30px 0 12px;color:var(--accent);font-size:16px}
+.group-title+.skill-grid{margin-top:0}
+.skill-grid article p{color:var(--muted);overflow-wrap:anywhere}
+.credential h3{margin:0}
+@media(max-width:730px){.top-inner{height:auto;min-height:65px;flex-wrap:wrap;padding:10px 0;gap:8px}.top-inner nav{order:3;width:100%;overflow-x:auto;white-space:nowrap;padding-bottom:5px}.experience-grid{grid-template-columns:1fr}.experience-card,.credential{padding:20px}.hero .art{opacity:.25}html{scroll-padding-top:115px}}
