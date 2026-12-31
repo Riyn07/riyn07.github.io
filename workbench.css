@@ -318,3 +318,7 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-seri
 .arch-branches .arch-trigger[aria-expanded=true]{border-color:var(--accent);background:#d4b37b12;}
 .arch-branches .arch-description:not([hidden]){border:1px solid var(--accent);border-top:0;background:var(--panel);flex:none;}
 .arch-branches .arch-node::after{content:"";flex:1 0 0;align-self:center;width:1px;background:#776443;pointer-events:none;}
+
+/* Exile Workbench cover: the eclipse from the application's own intro. */
+.cover.exile{place-items:end center;padding-bottom:4%;background:linear-gradient(transparent 45%,#120506d9),url(assets/exile/eclipse-800w.webp) 50% 0/cover}
+.cover.exile .seal,.cover.exile:before,.cover.exile:after{display:none}

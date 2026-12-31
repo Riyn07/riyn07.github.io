@@ -9,8 +9,10 @@
 <meta content="#141411" name="theme-color"/>
 <link href="https://riyn07.github.io/exile.html" hreflang="en" rel="alternate"/>
 <link href="workbench.css?v=1.0.2" rel="stylesheet"/>
+<link href="exile.css?v=1.0.0" rel="stylesheet"/>
 <link href="assets/icon.svg" rel="icon"/>
 <script defer="" src="workbench.js?v=1.0.1"></script>
+<script defer="" src="exile.js?v=1.0.0"></script>
 <link href="https://riyn07.github.io/exile-es.html" rel="canonical"/><link href="https://riyn07.github.io/exile-es.html" hreflang="es" rel="alternate"/><link href="https://riyn07.github.io/exile.html" hreflang="x-default" rel="alternate"/><meta content="website" property="og:type"/><meta content="Exile Workbench · Javier González" property="og:title"/><meta content="Exile Workbench, proyecto personal en desarrollo." property="og:description"/><meta content="https://riyn07.github.io/exile-es.html" property="og:url"/><meta content="https://riyn07.github.io/assets/social-preview.png" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Javier González — Developer Workbench" property="og:image:alt"/><meta content="es_ES" property="og:locale"/><meta content="en_US" property="og:locale:alternate"/><meta content="summary_large_image" name="twitter:card"/></head>
 <body>
 <a class="skip" href="#main">Ir al contenido</a>
@@ -23,6 +25,411 @@
 <a href="es.html#experience">Experiencia</a></nav>
 <div class="switch"><a aria-label="EN ES — Switch to English" href="exile.html" hreflang="en" id="language"><span class="">EN</span><span class="current">ES</span></a></div>
 </div></header>
-<main id="main"><section class="case-hero"><div class="wrap"><a class="back" href="es.html#projects">← Todos los proyectos</a><p class="status wip">Proyecto personal · En desarrollo activo</p><h1>Exile Workbench</h1><p class="intro">Comparación de equipamiento y simulación de personajes para Path of Exile 2.</p><div class="tags"><span>React</span><span>TypeScript</span><span>Node.js</span></div></div></section><section class="wrap section"><h2>Objetivos del proyecto</h2><p>Ayudar a los jugadores a evaluar opciones de equipamiento antes de gastar recursos del juego. El proyecto sigue en desarrollo; se están validando la precisión de las simulaciones y las reglas de fabricación.</p><div class="skill-grid"><article><h3>Quick Sim</h3><p>Estadísticas del personaje e importación de builds.</p></article><article><h3>Forge</h3><p>Validación de modificadores y planificación de fabricación.</p></article><article><h3>Top Gear</h3><p>Comparación de candidatos de equipamiento.</p></article><article><h3>Passive Tree</h3><p>Exploración interactiva del árbol de habilidades pasivas.</p></article></div></section><section class="wrap section"><h2>Enfoque técnico</h2><p>React y TypeScript para la interfaz, Node.js para el procesamiento de datos, datos del juego versionados y comparación con Path of Building 2 como referencia.</p></section><div class="wrap"><section class="section arch-section" id="architecture"><h2>Arquitectura de la aplicación</h2><p class="muted">Esquema conceptual. Selecciona una capa para explorar su función.</p><div class="arch-map"><div class="arch-node arch-node-0"><button aria-controls="arch-description-0" aria-expanded="false" class="arch-trigger" type="button"><strong>Interfaz</strong><small>React / TypeScript</small></button><div class="arch-description" hidden="" id="arch-description-0"><p>Exploración de equipamiento y árbol de habilidades.</p></div></div><div aria-hidden="true" class="arch-line"></div><div class="arch-node arch-node-1"><button aria-controls="arch-description-1" aria-expanded="false" class="arch-trigger" type="button"><strong>Procesamiento</strong><small>Node.js</small></button><div class="arch-description" hidden="" id="arch-description-1"><p>Procesamiento de datos para las herramientas de comparación.</p></div></div><div aria-hidden="true" class="arch-fork"></div><div class="arch-branches"><div class="arch-node arch-node-2"><button aria-controls="arch-description-2" aria-expanded="false" class="arch-trigger" type="button"><strong>Simulación y comparación</strong><small>Quick Sim / Top Gear</small></button><div class="arch-description" hidden="" id="arch-description-2"><p>Evaluación de personajes y candidatos; precisión en validación.</p></div></div><div class="arch-node arch-node-3"><button aria-controls="arch-description-3" aria-expanded="false" class="arch-trigger" type="button"><strong>Reglas de equipamiento</strong><small>Forge</small></button><div class="arch-description" hidden="" id="arch-description-3"><p>Validación de modificadores y planificación de crafting en desarrollo.</p></div></div></div><div aria-hidden="true" class="arch-fork arch-join"></div><div class="arch-node arch-node-4"><button aria-controls="arch-description-4" aria-expanded="false" class="arch-trigger" type="button"><strong>Datos y referencia</strong><small>Game data / PoB2</small></button><div class="arch-description" hidden="" id="arch-description-4"><p>Catálogos versionados y contraste con Path of Building 2.</p></div></div></div></section><script>document.querySelectorAll('.arch-trigger').forEach(button => { button.addEventListener('click', () => { const wasOpen = button.getAttribute('aria-expanded') === 'true'; document.querySelectorAll('.arch-trigger').forEach(item => { item.setAttribute('aria-expanded', 'false'); document.getElementById(item.getAttribute('aria-controls')).hidden = true; }); if (!wasOpen) { button.setAttribute('aria-expanded', 'true'); document.getElementById(button.getAttribute('aria-controls')).hidden = false; } }); });</script></div></main><footer class="wrap footer"><a href="https://github.com/riyn07">GitHub ↗</a><a href="https://www.linkedin.com/in/javier-gonzalez-dev/">LinkedIn ↗</a><a href="#main">Volver arriba ↑</a></footer>
+<main id="main"><section class="case-hero"><div class="wrap"><a class="back" href="es.html#projects">← Todos los proyectos</a><p class="status wip">Proyecto personal · En desarrollo activo</p><h1>Exile Workbench</h1><p class="intro">Comparación de equipamiento y simulación de personajes para Path of Exile 2.</p><div class="tags"><span>React</span><span>TypeScript</span><span>Node.js</span></div><nav class="case-nav" aria-label="En esta página"><a href="#problem">Problema</a><a href="#demo">Árbol de ejemplo</a><a href="#before-after">Antes y después</a><a href="#architecture">Arquitectura</a><a href="#code">Código</a><a href="#challenges">Retos</a><a href="#decisions">Decisiones</a><a href="#role">Mi papel</a></nav></div></section>
+<section class="wrap section" id="problem"><h2>El problema y la solución</h2><p class="lede">En Path of Exile 2, mejorar una pieza de equipo gasta recursos del juego, y es difícil saber de antemano si el personaje saldrá ganando. Exile Workbench carga el personaje, prueba los cambios con Path of Building 2 y enseña la diferencia antes de gastar nada.</p></section>
+<section class="wrap section"><h2>Objetivos del proyecto</h2><p>Ayudar a los jugadores a evaluar opciones de equipamiento antes de gastar recursos del juego. El proyecto sigue en desarrollo; se están validando la precisión de las simulaciones y las reglas de fabricación.</p><div class="skill-grid"><article><h3>Quick Sim</h3><p>Estadísticas del personaje e importación de builds.</p></article><article><h3>Forge</h3><p>Validación de modificadores y planificación de fabricación.</p></article><article><h3>Top Gear</h3><p>Comparación de candidatos de equipamiento.</p></article><article><h3>Passive Tree</h3><p>Exploración interactiva del árbol de habilidades pasivas.</p></article></div></section>
+<section class="wrap section" id="demo"><h2>Árbol de ejemplo</h2><p class="lede">Una muestra de cómo se dibuja y se mueve el árbol de pasivas. Los nodos son inventados: no lleva datos ni imágenes del juego. Solo se dibuja lo que cabe en pantalla, y el contador lo muestra.</p><div class="tree-demo"><canvas id="tree-canvas" tabindex="0" role="application" aria-label="Árbol de ejemplo. Arrastra para moverlo, usa las flechas del teclado y las teclas más y menos para acercar o alejar."></canvas><noscript><p>El árbol de ejemplo necesita JavaScript.</p></noscript><div class="tree-bar"><button id="tree-out" type="button" aria-label="Alejar">−</button><button id="tree-in" type="button" aria-label="Acercar">+</button><button id="tree-fit" type="button">Ver entero</button><output id="tree-readout" data-text="Dibujando {a} de {b} nodos"></output></div></div><p class="muted small">Arrastra para mover. Haz clic en el árbol para usar la rueda.</p></section>
+<section class="wrap section" id="before-after"><h2>Antes y después</h2><p class="lede">Rediseño de diciembre de 2026: menos textos de ayuda, menos cajas y más espacio para lo que se consulta. Las zonas rayadas tapan las imágenes oficiales del juego.</p><div class="pair"><h3>Quick Sim</h3><figure><a href="assets/exile/quick-sim-before-1600w.webp"><img alt="Quick Sim: antes" decoding="async" loading="lazy" width="1600" height="900" src="assets/exile/quick-sim-before-800w.webp" srcset="assets/exile/quick-sim-before-800w.webp 800w, assets/exile/quick-sim-before-1600w.webp 1600w" sizes="(max-width: 730px) 90vw, 560px"/></a><figcaption><b>Antes</b>El título, la barra de herramientas y el perfil ocupaban un tercio de la pantalla, y los datos de defensa quedaban cortados.</figcaption></figure><figure><a href="assets/exile/quick-sim-after-1600w.webp"><img alt="Quick Sim: después" decoding="async" loading="lazy" width="1600" height="900" src="assets/exile/quick-sim-after-800w.webp" srcset="assets/exile/quick-sim-after-800w.webp 800w, assets/exile/quick-sim-after-1600w.webp 1600w" sizes="(max-width: 730px) 90vw, 560px"/></a><figcaption><b>Después</b>Todo cabe en una sola franja. El equipo y las defensas se ven sin bajar.</figcaption></figure></div><div class="pair"><h3>Forge</h3><figure><a href="assets/exile/forge-before-1600w.webp"><img alt="Forge: antes" decoding="async" loading="lazy" width="1600" height="900" src="assets/exile/forge-before-800w.webp" srcset="assets/exile/forge-before-800w.webp 800w, assets/exile/forge-before-1600w.webp 1600w" sizes="(max-width: 730px) 90vw, 560px"/></a><figcaption><b>Antes</b>Apartados numerados, etiquetas repetidas y tres líneas de ayuda antes de la lista.</figcaption></figure><figure><a href="assets/exile/forge-after-1600w.webp"><img alt="Forge: después" decoding="async" loading="lazy" width="1600" height="900" src="assets/exile/forge-after-800w.webp" srcset="assets/exile/forge-after-800w.webp 800w, assets/exile/forge-after-1600w.webp 1600w" sizes="(max-width: 730px) 90vw, 560px"/></a><figcaption><b>Después</b>Los filtros se explican solos y la lista empieza más arriba.</figcaption></figure></div><table class="figures"><caption>Medidas tomadas en un solo PC, con la versión anterior y la nueva.</caption><thead><tr><th scope="col">Qué se midió</th><th scope="col">Antes</th><th scope="col">Después</th></tr></thead><tbody><tr><th scope="row">Memoria máxima de la página al comparar 60 mejoras de amuleto y 4 anillos</th><td>7,3 GB</td><td>4,3 GB</td></tr><tr><th scope="row">Parón más largo de la animación al cargar, a 2560 × 1440</th><td>522–1105 ms</td><td>42–67 ms</td></tr><tr><th scope="row">Descarga al volver a entrar</th><td>58 MB</td><td>2 MB</td></tr><tr><th scope="row">Tiempo por fotograma al mover el árbol (el 95 % queda por debajo)</th><td>266,5 ms</td><td>16,9 ms</td></tr></tbody></table></section>
+<section class="wrap section"><h2>Enfoque técnico</h2><p>React y TypeScript para la interfaz, Node.js para el procesamiento de datos, datos del juego versionados y comparación con Path of Building 2 como referencia.</p></section><div class="wrap"><section class="section arch-section" id="architecture"><h2>Arquitectura de la aplicación</h2><p class="muted">Esquema conceptual. Selecciona una capa para explorar su función.</p><div class="arch-map"><div class="arch-node arch-node-0"><button aria-controls="arch-description-0" aria-expanded="false" class="arch-trigger" type="button"><strong>Interfaz</strong><small>React / TypeScript</small></button><div class="arch-description" hidden="" id="arch-description-0"><p>Exploración de equipamiento y árbol de habilidades.</p></div></div><div aria-hidden="true" class="arch-line"></div><div class="arch-node arch-node-1"><button aria-controls="arch-description-1" aria-expanded="false" class="arch-trigger" type="button"><strong>Procesamiento</strong><small>Node.js</small></button><div class="arch-description" hidden="" id="arch-description-1"><p>Procesamiento de datos para las herramientas de comparación.</p></div></div><div aria-hidden="true" class="arch-fork"></div><div class="arch-branches"><div class="arch-node arch-node-2"><button aria-controls="arch-description-2" aria-expanded="false" class="arch-trigger" type="button"><strong>Simulación y comparación</strong><small>Quick Sim / Top Gear</small></button><div class="arch-description" hidden="" id="arch-description-2"><p>Evaluación de personajes y candidatos; precisión en validación.</p></div></div><div class="arch-node arch-node-3"><button aria-controls="arch-description-3" aria-expanded="false" class="arch-trigger" type="button"><strong>Reglas de equipamiento</strong><small>Forge</small></button><div class="arch-description" hidden="" id="arch-description-3"><p>Validación de modificadores y planificación de crafting en desarrollo.</p></div></div></div><div aria-hidden="true" class="arch-fork arch-join"></div><div class="arch-node arch-node-4"><button aria-controls="arch-description-4" aria-expanded="false" class="arch-trigger" type="button"><strong>Datos y referencia</strong><small>Game data / PoB2</small></button><div class="arch-description" hidden="" id="arch-description-4"><p>Catálogos versionados y contraste con Path of Building 2.</p></div></div></div></section><script>document.querySelectorAll('.arch-trigger').forEach(button => { button.addEventListener('click', () => { const wasOpen = button.getAttribute('aria-expanded') === 'true'; document.querySelectorAll('.arch-trigger').forEach(item => { item.setAttribute('aria-expanded', 'false'); document.getElementById(item.getAttribute('aria-controls')).hidden = true; }); if (!wasOpen) { button.setAttribute('aria-expanded', 'true'); document.getElementById(button.getAttribute('aria-controls')).hidden = false; } }); });</script></div>
+<section class="wrap section" id="code"><h2>Código</h2><p class="lede">El repositorio es privado. Estos son trozos de la interfaz, acortados y con algunos nombres cambiados para que se lean solos. El cálculo no se enseña.</p><div class="code-view"><nav class="code-files" aria-label="Archivos"><p>Interfaz</p><a href="#code-item-card">item-card.css</a><a href="#code-light-dismiss">light-dismiss.ts</a><a href="#code-adaptive-detail">adaptive-detail.ts</a><p>Diseño adaptable</p><a href="#code-equipment-grid">equipment-grid.css</a><a href="#code-even-cards">even-cards.ts</a><p>Árbol de pasivas</p><a href="#code-tree-zoom">tree-zoom.ts</a><a href="#code-spatial-index">spatial-index.mjs</a><a href="#code-draw-slices">draw-slices.mjs</a><a href="#code-latest-frame">latest-frame.mjs</a><p>Idiomas</p><a href="#code-show-in-language">show-in-language.mjs</a><p>Pruebas de pantalla</p><a href="#code-layout-browser-test">layout.browser.test.mjs</a><a href="#code-latest-frame-test">latest-frame.test.mjs</a></nav><div class="code-parts">
+<article class="code-part" id="code-item-card"><div class="code-about"><h3>Ficha de objeto</h3><dl><div><dt>Qué resuelve</dt><dd>El color de la rareza aparece en el nombre, el borde y el icono, y tiene que ser siempre el mismo.</dd></div><div><dt>Por qué así</dt><dd>Una sola variable manda sobre todos. Una rareza nueva es una línea, y ninguna parte se queda con el color antiguo.</dd></div></dl></div>
+<pre tabindex="0" aria-label="item-card.css"><code data-lang="css">/* One variable carries the rarity: name, border and icon frame follow it. */
+.item-card {
+  --rarity: #c8c8c8;
+  box-sizing: border-box;
+  inline-size: min(25rem, calc(100vw - 1rem));
+  max-block-size: min(42rem, calc(100dvh - 1rem));
+  overflow: auto;
+  border: 1px solid var(--rarity);
+  background: #17181a;
+  text-align: center;
+
+  &amp;[data-rarity=MAGIC]  { --rarity: #8888ff; }
+  &amp;[data-rarity=RARE]   { --rarity: #ffff77; }
+  &amp;[data-rarity=UNIQUE] { --rarity: #af6025; }
+
+  &amp; &gt; header {
+    display: grid;
+    gap: .15rem;
+    padding: .65rem .8rem;
+    background: #26282b;
+    color: var(--rarity);
+    overflow-wrap: anywhere;
+  }
+  &amp; [data-kind=properties]   { color: #e7ded2; }
+  &amp; [data-kind=requirements] { color: #c9c1b6; }
+  &amp; [data-kind=modifiers]    { color: #b7b7ff; }
+}</code></pre></article>
+<article class="code-part" id="code-light-dismiss"><div class="code-about"><h3>Cerrar una ventana al pulsar fuera</h3><dl><div><dt>Qué resuelve</dt><dd>Una ventana también debe cerrarse al pulsar fuera, no solo con su botón o con Escape.</dd></div><div><dt>Por qué así</dt><dd>Cuenta dónde empieza la pulsación: si alguien selecciona texto y suelta fuera, la ventana no se cierra.</dd></div></dl></div>
+<pre tabindex="0" aria-label="light-dismiss.ts"><code data-lang="code">// Windows close when the person clicks outside them. Escape does the same.
+const outside = (node: Element, event: MouseEvent) =&gt; {
+  const box = node.getBoundingClientRect()
+  return event.clientX &lt; box.left || event.clientX &gt; box.right
+    || event.clientY &lt; box.top || event.clientY &gt; box.bottom
+}
+
+export function mountLightDismiss() {
+  let pressed: EventTarget | null = null
+
+  document.addEventListener('pointerdown', event =&gt; {
+    pressed = null
+    const target = event.target
+    // Only when the press starts outside: selecting text may end there.
+    if (event.button === 0 &amp;&amp; target instanceof HTMLDialogElement
+      &amp;&amp; target.open &amp;&amp; outside(target, event)) pressed = target
+  }, true)
+
+  document.addEventListener('click', event =&gt; {
+    const dialog = event.target
+    if (!(dialog instanceof HTMLDialogElement) || dialog !== pressed) return
+    if (!dialog.open || !outside(dialog, event)) return
+    // The same question Escape asks: a window that is saving may answer no.
+    const allowed = dialog.dispatchEvent(new Event('cancel', { cancelable: true }))
+    if (allowed &amp;&amp; dialog.open) dialog.close()
+  })
+}</code></pre></article>
+<article class="code-part" id="code-adaptive-detail"><div class="code-about"><h3>Fondo animado que se adapta</h3><dl><div><dt>Qué resuelve</dt><dd>El fondo perdía fluidez cuando la tarjeta gráfica estaba ocupada, por ejemplo con el juego abierto.</dd></div><div><dt>Por qué así</dt><dd>Baja la resolución por pasos y la recupera al parar. Si subirla no funciona, espera cada vez más antes de volver a probar.</dd></div></dl></div>
+<pre tabindex="0" aria-label="adaptive-detail.ts"><code data-lang="code">// Keeps the background fluid when the graphics card is busy: it draws
+// fewer pixels while frames arrive late, never a different picture.
+export const STEPS = [1, .7, .5, .36]
+
+export function createPace(set: (scale: number) =&gt; void) {
+  let step = 0, frames = 0, spent = 0, skip = 2
+  let good = 0, patience = 1500, trial = false
+  const go = (next: number) =&gt; {
+    step = next; frames = spent = good = 0; skip = 2
+    set(STEPS[step])
+  }
+  return {
+    /** `limit` is the slowest average frame that still looks fluid, in ms. */
+    frame(ms: number, limit: number, floor = STEPS.length - 1) {
+      // The first frames after a change include the cost of the change itself.
+      if (skip &gt; 0) { skip--; return }
+      spent += ms
+      if (++frames &lt; 6) return
+      const mean = spent / frames
+      good = mean &gt; limit ? 0 : good + spent
+      frames = spent = 0
+      if (mean &gt; limit &amp;&amp; step &lt; floor) {
+        // More detail was tried and did not fit: wait longer before trying again.
+        if (trial) patience = Math.min(patience * 4, 120_000)
+        trial = false
+        go(Math.min(floor, step + (mean &gt; limit * 2 ? 2 : 1)))
+      } else if (good &gt;= patience) {
+        if (step) { trial = true; go(step - 1) } else { trial = false; good = 0 }
+      }
+    },
+    /** The motion has ended: sharpness matters again. */
+    settle() { if (step) go(0) },
+  }
+}</code></pre></article>
+<article class="code-part" id="code-equipment-grid"><div class="code-about"><h3>Rejilla del equipo</h3><dl><div><dt>Qué resuelve</dt><dd>La misma pantalla tiene que servir en un portátil y en un monitor 4K.</dd></div><div><dt>Por qué así</dt><dd>Las medidas van en rem y las columnas pueden encoger hasta cero, así un nombre largo no ensancha la página.</dd></div></dl></div>
+<pre tabindex="0" aria-label="equipment-grid.css"><code data-lang="css">/* Sizes in rem and minmax(0, …): long names never push the page sideways. */
+.equipment {
+  display: grid;
+  grid-template-columns: minmax(0, 22.25rem) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+  min-inline-size: 0;
+}
+.equipment .slots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  min-inline-size: 0;
+
+  &amp;[data-columns="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 95rem) {
+  .equipment { grid-template-columns: minmax(0, 19rem) minmax(0, 1fr); gap: 1.25rem; }
+}
+/* Large monitors: everything grows together instead of leaving empty margins. */
+@media (min-width: 137.5rem) {
+  .equipment { grid-template-columns: minmax(0, 25rem) minmax(0, 1fr); }
+  .equipment .slots { zoom: 1.125; }
+}
+@media (width &lt; 56rem) {
+  .equipment, .equipment .slots { grid-template-columns: minmax(0, 1fr); }
+}</code></pre></article>
+<article class="code-part" id="code-even-cards"><div class="code-about"><h3>Tarjetas sin huérfanas</h3><dl><div><dt>Qué resuelve</dt><dd>Al repartir tarjetas en filas, la última puede quedarse con una sola.</dd></div><div><dt>Por qué así</dt><dd>CSS no sabe cuántas tarjetas hay. Una cuenta corta elige las columnas y solo escribe cuando cambian.</dd></div></dl></div>
+<pre tabindex="0" aria-label="even-cards.ts"><code data-lang="code">/** Columns that leave no card alone in the last row, when there is another way. */
+export function evenColumns(cards: number, most: number) {
+  const max = Math.max(1, Math.floor(most))
+  if (cards &lt;= max) return Math.max(1, cards)
+  return Math.ceil(cards / Math.ceil(cards / max))
+}
+
+/** Cards of one width (in rem) that fill the row. */
+export function evenCards(grid: HTMLElement, width: number) {
+  const fit = () =&gt; {
+    if (!grid.clientWidth) return
+    const style = getComputedStyle(grid)
+    const rem = parseFloat(getComputedStyle(document.documentElement).fontSize)
+    const gap = parseFloat(style.columnGap) || 0
+    const room = grid.clientWidth
+      - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight)
+    const most = (room + gap) / (width * rem + gap)
+    const columns = String(evenColumns(grid.childElementCount, most))
+    // Written only when it changes, so the observer does not call itself.
+    if (grid.style.getPropertyValue('--cols') !== columns)
+      grid.style.setProperty('--cols', columns)
+  }
+  new ResizeObserver(fit).observe(grid)
+  return fit
+}</code></pre></article>
+<article class="code-part" id="code-tree-zoom"><div class="code-about"><h3>Zoom hacia el puntero</h3><dl><div><dt>Qué resuelve</dt><dd>Al acercar, el punto que miras tiene que quedarse en su sitio.</dd></div><div><dt>Por qué así</dt><dd>Se guarda qué punto del árbol está bajo el puntero y se mueve la cámara para dejarlo en el mismo píxel.</dd></div></dl></div>
+<pre tabindex="0" aria-label="tree-zoom.ts"><code data-lang="code">// Zooms towards the pointer: the point under it stays where it is.
+const zoomAt = (delta: number, x: number, y: number) =&gt; {
+  const nextLevel = Math.max(0, Math.min(20, zoomLevel + delta))
+  if (nextLevel === zoomLevel) return
+  beginGesture()
+
+  // Which point of the tree is under the pointer now?
+  const before = transform()
+  const worldX = (x - before.offsetX) / before.unit
+  const worldY = (y - before.offsetY) / before.unit
+
+  zoomLevel = nextLevel
+  scale = zoomLevel === 0 ? 1 : DEFAULT_SCALE * 1.2 ** (zoomLevel - 3)
+
+  // Move the camera so that point lands on the same pixel.
+  panX = 0; panY = 0
+  const base = transform()
+  panX = x - worldX * base.unit - base.offsetX
+  panY = y - worldY * base.unit - base.offsetY
+
+  // The tree can never be dragged completely out of view.
+  const clampFactor = 1.2 ** zoomLevel * 2 / 3
+  const limitX = base.rect.width * clampFactor
+  const limitY = base.rect.height * clampFactor
+  panX = Math.max(-limitX, Math.min(limitX, panX))
+  panY = Math.max(-limitY, Math.min(limitY, panY))
+  scheduleDraw()
+}
+
+canvas.addEventListener('wheel', event =&gt; {
+  event.preventDefault()
+  if (event.altKey) return
+  const rect = canvas.getBoundingClientRect()
+  const steps = event.shiftKey ? 3 : 1
+  zoomAt(event.deltaY &lt; 0 ? steps : -steps,
+    event.clientX - rect.left, event.clientY - rect.top)
+}, { passive: false })</code></pre></article>
+<article class="code-part" id="code-spatial-index"><div class="code-about"><h3>Buscar solo lo visible</h3><dl><div><dt>Qué resuelve</dt><dd>Con miles de nodos, revisarlos todos en cada movimiento es trabajo perdido.</dd></div><div><dt>Por qué así</dt><dd>El árbol se divide en celdas una vez, porque no cambia de forma. Después solo se miran las celdas que están en pantalla.</dd></div></dl></div>
+<pre tabindex="0" aria-label="spatial-index.mjs"><code data-lang="code">const intersects = (a, b) =&gt;
+  a.minX &lt;= b.maxX &amp;&amp; a.maxX &gt;= b.minX &amp;&amp; a.minY &lt;= b.maxY &amp;&amp; a.maxY &gt;= b.minY;
+
+/** Splits the tree into cells, so a frame only looks at what is on screen. */
+export function createTreeSpatialIndex(items, getBounds, cellSize = 768) {
+  const buckets = new Map();
+  const cell = value =&gt; Math.floor(value / cellSize);
+  const eachCell = (rect, visit) =&gt; {
+    for (let x = cell(rect.minX); x &lt;= cell(rect.maxX); x += 1)
+      for (let y = cell(rect.minY); y &lt;= cell(rect.maxY); y += 1) visit(`${x}:${y}`);
+  };
+
+  items.forEach((item, order) =&gt; {
+    const record = { item, bounds: getBounds(item), order };
+    eachCell(record.bounds, key =&gt; {
+      if (!buckets.has(key)) buckets.set(key, []);
+      buckets.get(key).push(record);
+    });
+  });
+
+  return {
+    query(rect) {
+      const seen = new Set(), matches = [];
+      eachCell(rect, key =&gt; {
+        for (const record of buckets.get(key) ?? []) {
+          if (seen.has(record.order) || !intersects(record.bounds, rect)) continue;
+          seen.add(record.order);
+          matches.push(record);
+        }
+      });
+      // The original order decides what is painted on top.
+      return matches.sort((a, b) =&gt; a.order - b.order).map(record =&gt; record.item);
+    },
+  };
+}</code></pre></article>
+<article class="code-part" id="code-draw-slices"><div class="code-about"><h3>Dibujar por partes</h3><dl><div><dt>Qué resuelve</dt><dd>Dibujar el árbol entero de golpe congelaba la página.</dd></div><div><dt>Por qué así</dt><dd>El trabajo se reparte en fotogramas y la imagen anterior sigue a la vista hasta que la nueva está completa. Tarda algo más en total, pero la página responde.</dd></div></dl></div>
+<pre tabindex="0" aria-label="draw-slices.mjs"><code data-lang="code">// Drawing the whole tree at once would freeze the page. Each layer is a
+// generator that yields after every element; one slice runs per frame.
+// The budget is soft: a single drawing operation may exceed it.
+export function runTreeDrawSlice(queue, {
+  now = () =&gt; performance.now(), budgetMs = 8, maxSteps = 256,
+} = {}) {
+  const start = now();
+  let steps = 0;
+  while (queue.length) {
+    const step = queue[0].next();
+    steps++;
+    if (step.done) queue.shift();
+    if (steps &gt;= maxSteps || now() - start &gt;= budgetMs) break;
+  }
+  return queue.length === 0; // true: the new picture is complete
+}</code></pre></article>
+<article class="code-part" id="code-latest-frame"><div class="code-about"><h3>Un movimiento por fotograma</h3><dl><div><dt>Qué resuelve</dt><dd>El ratón envía más avisos de los que la pantalla puede mostrar.</dd></div><div><dt>Por qué así</dt><dd>Solo se usa el último de cada fotograma. Si el puntero sale del árbol, el aviso pendiente se cancela.</dd></div></dl></div>
+<pre tabindex="0" aria-label="latest-frame.mjs"><code data-lang="code">// A mouse can send more events than the screen can show.
+// Only the latest one of each frame is used.
+export function createLatestFrame(consume, {
+  request = requestAnimationFrame, cancel = cancelAnimationFrame,
+} = {}) {
+  let frame = null, latest, pending = false, disposed = false, epoch = 0;
+  function clear() {
+    epoch++;
+    if (frame !== null) cancel(frame);
+    frame = null; latest = undefined; pending = false;
+  }
+  return Object.freeze({
+    push(value) {
+      if (disposed) return;
+      latest = value; pending = true;
+      if (frame !== null) return;
+      const current = epoch;
+      frame = request(() =&gt; {
+        if (disposed || current !== epoch) return;
+        frame = null;
+        if (!pending) return;
+        const value = latest;
+        latest = undefined; pending = false;
+        consume(value);
+      });
+    },
+    clear,
+    dispose() { disposed = true; clear(); },
+  });
+}</code></pre></article>
+<article class="code-part" id="code-show-in-language"><div class="code-about"><h3>Cambiar de idioma sin recargar</h3><dl><div><dt>Qué resuelve</dt><dd>La web se escribió en inglés y había que ofrecerla también en español.</dd></div><div><dt>Por qué así</dt><dd>Una capa traduce lo que se muestra, también lo que aparece después. Lo que no tiene traducción se queda en inglés, sin inventarla.</dd></div></dl></div>
+<pre tabindex="0" aria-label="show-in-language.mjs"><code data-lang="code">// The page is written in English. This layer changes each text as it is shown,
+// and also what the page writes later. stop() puts the English back.
+export function showIn(root, { say, english }) {
+  const texts = new Map();
+
+  const translate = text =&gt; {
+    if (texts.get(text)?.shown === text.data) return;
+    // Names typed by the person are never touched.
+    if (text.parentElement?.closest('script, style, textarea, [data-own-words]')) return;
+    const shown = say(text.data);
+    if (shown === text.data) {
+      // Copied by the page from another place that was already translated.
+      const own = english(text.data);
+      if (own === text.data) texts.delete(text);
+      else texts.set(text, { english: own, shown });
+      return;
+    }
+    texts.set(text, { english: text.data, shown });
+    text.data = shown;
+  };
+
+  const all = start =&gt; {
+    if (start.nodeType === Node.TEXT_NODE) return translate(start);
+    const walk = document.createTreeWalker(start, NodeFilter.SHOW_TEXT);
+    while (walk.nextNode()) translate(walk.currentNode);
+  };
+
+  const watch = new MutationObserver(records =&gt; {
+    for (const record of records) {
+      if (record.type === 'characterData') translate(record.target);
+      else for (const added of record.addedNodes) all(added);
+    }
+  });
+  all(root);
+  watch.observe(root, { subtree: true, childList: true, characterData: true });
+
+  return {
+    stop() {
+      watch.disconnect();
+      for (const [text, seen] of texts)
+        if (text.data === seen.shown) text.data = seen.english;
+      texts.clear();
+    },
+  };
+}</code></pre></article>
+<article class="code-part" id="code-layout-browser-test"><div class="code-about"><h3>Nada se corta ni se pisa</h3><dl><div><dt>Qué resuelve</dt><dd>Un cambio de estilo puede romper un ancho de pantalla que nadie está mirando.</dd></div><div><dt>Por qué así</dt><dd>La prueba abre un navegador y mide las cajas en cuatro anchos: que no se pisen, no se salgan y no corten nombres.</dd></div></dl></div>
+<pre tabindex="0" aria-label="layout.browser.test.mjs"><code data-lang="code">// Runs in a real browser: every slot is on screen, whole, at every desktop width.
+for (const [width, columns] of [[1280, 2], [1920, 3], [2560, 3], [3840, 3]]) {
+  await send('Emulation.setDeviceMetricsOverride', {
+    width, height: Math.round(width * 9 / 16), deviceScaleFactor: 1, mobile: false,
+  });
+  await waitFor('document.querySelector(".slots").dataset.columns',
+    value =&gt; value === String(columns));
+
+  const measured = await evaluate(`(() =&gt; {
+    const page = document.documentElement;
+    const list = document.querySelector('.equipment').getBoundingClientRect();
+    const boxes = [...document.querySelectorAll('.slot')]
+      .map(node =&gt; node.getBoundingClientRect());
+    const crossed = (a, b) =&gt; a.left &lt; b.right - 1 &amp;&amp; b.left &lt; a.right - 1
+      &amp;&amp; a.top &lt; b.bottom - 1 &amp;&amp; b.top &lt; a.bottom - 1;
+    return {
+      overlap: boxes.some((a, i) =&gt; boxes.some((b, j) =&gt; j &gt; i &amp;&amp; crossed(a, b))),
+      escaping: boxes.some(box =&gt; box.left &lt; list.left - 1 || box.right &gt; list.right + 1),
+      overflow: page.scrollWidth &gt; page.clientWidth,
+      cutNames: [...document.querySelectorAll('.slot .name')]
+        .filter(node =&gt; node.scrollWidth &gt; node.clientWidth + 1)
+        .map(node =&gt; node.textContent),
+    };
+  })()`);
+
+  assert.deepEqual(measured,
+    { overlap: false, escaping: false, overflow: false, cutNames: [] },
+    `Equipment at ${width}px`);
+}</code></pre></article>
+<article class="code-part" id="code-latest-frame-test"><div class="code-about"><h3>Probar el tiempo sin esperar</h3><dl><div><dt>Qué resuelve</dt><dd>Lo que depende de los fotogramas suele dar pruebas que fallan a ratos.</dd></div><div><dt>Por qué así</dt><dd>El reloj lo mueve la propia prueba, así que el resultado es siempre el mismo.</dd></div></dl></div>
+<pre tabindex="0" aria-label="latest-frame.test.mjs"><code data-lang="code">import test from 'node:test';
+import assert from 'node:assert/strict';
+import { createLatestFrame } from './latest-frame.mjs';
+
+// A clock the test moves by hand: no waiting and no random failures.
+function clock() {
+  let id = 0;
+  const frames = new Map();
+  return {
+    request(fn) { frames.set(++id, fn); return id; },
+    cancel(i) { frames.delete(i); },
+    tick() {
+      const current = [...frames.values()];
+      frames.clear();
+      for (const fn of current) fn(0);
+    },
+    size: () =&gt; frames.size,
+    callbacks: () =&gt; [...frames.values()],
+  };
+}
+
+test('120 pointer events in one frame are handled once, with the latest position', () =&gt; {
+  const c = clock(), out = [], q = createLatestFrame(v =&gt; out.push(v), c);
+  for (let i = 0; i &lt; 120; i++) q.push(i);
+  assert.equal(c.size(), 1);
+  assert.deepEqual(out, []);
+  c.tick();
+  assert.deepEqual(out, [119]);
+});
+
+test('leaving the tree cancels a pointer that was already waiting', () =&gt; {
+  const c = clock(), out = [], q = createLatestFrame(v =&gt; out.push(v), c);
+  q.push('old');
+  const old = c.callbacks()[0];
+  q.clear();
+  q.push('new');
+  old(0);
+  c.tick();
+  assert.deepEqual(out, ['new']);
+});</code></pre></article>
+</div></div></section>
+<section class="wrap section" id="challenges"><h2>Retos</h2><div class="quest-list">
+<details class="quest-entry" open=""><summary><span class="quest-id">C-001</span><span class="quest-heading"><strong>La pestaña que se quedaba sin memoria</strong><span class="quest-tech">Memoria · Web Workers</span></span><span aria-hidden="true" class="quest-toggle"></span></summary><dl><div><dt>Problema</dt><dd>Al comparar muchas mejoras de amuleto, el navegador cerraba la pestaña, aunque al PC le quedaban unos 20 GB libres.</dd></div><div><dt>Causa y solución</dt><dd>Cada opción abría su propia copia del motor de cálculo, todas a la vez y sin límite: 29 copias con 20 opciones. Ahora se reutilizan las que ya están abiertas y hay un máximo.</dd></div><div><dt>Resultado</dt><dd>Con 20 opciones, de 14,2 a 5,4 GB y de 46 a 19 segundos, con el mismo mejor resultado. Falta probarlo en equipos con 32 GB o menos.</dd></div></dl></details>
+<details class="quest-entry"><summary><span class="quest-id">C-002</span><span class="quest-heading"><strong>La animación que se paraba al cargar</strong><span class="quest-tech">Canvas · OffscreenCanvas</span></span><span aria-hidden="true" class="quest-toggle"></span></summary><dl><div><dt>Problema</dt><dd>El eclipse del fondo se congelaba hasta un segundo mientras la página leía los datos del juego.</dd></div><div><dt>Causa y solución</dt><dd>El dibujo y la carga compartían el mismo hilo. La animación pasó a un worker con su propio lienzo.</dd></div><div><dt>Resultado</dt><dd>El parón más largo bajó de entre 522 y 1105 ms a entre 42 y 67 ms, a 2560 × 1440.</dd></div></dl></details>
+<details class="quest-entry"><summary><span class="quest-id">C-003</span><span class="quest-heading"><strong>El árbol que iba a tirones</strong><span class="quest-tech">Canvas · Rendimiento</span></span><span aria-hidden="true" class="quest-toggle"></span></summary><dl><div><dt>Problema</dt><dd>Mover el árbol de pasivas daba saltos. Una grabación mostró fotogramas de 266,5 ms y nueve bloqueos largos.</dd></div><div><dt>Causa y solución</dt><dd>Cada imagen que llegaba obligaba a redibujar todo. Ahora se agrupan los avisos y se conserva la imagen mientras se arrastra.</dd></div><div><dt>Resultado</dt><dd>En la siguiente grabación, 16,9 ms. Aún quedaba algún bloqueo suelto, y por eso el dibujo se repartió después en partes.</dd></div></dl></details>
+</div></section>
+<section class="wrap section" id="decisions"><h2>Decisiones</h2><div class="quest-list">
+<details class="quest-entry" open=""><summary><span class="quest-id">D-001</span><span class="quest-heading"><strong>Path of Building 2 como motor</strong></span><span aria-hidden="true" class="quest-toggle"></span></summary><dl><div><dt>Elegí</dt><dd>Usar el motor que ya usa la comunidad.</dd></div><div><dt>En lugar de</dt><dd>Escribir mis propias fórmulas y mantenerlas en cada parche.</dd></div><div><dt>La pega</dt><dd>Ocupa mucha memoria y dependo de sus actualizaciones.</dd></div></dl></details>
+<details class="quest-entry"><summary><span class="quest-id">D-002</span><span class="quest-heading"><strong>Menos memoria antes que más velocidad</strong></span><span aria-hidden="true" class="quest-toggle"></span></summary><dl><div><dt>Elegí</dt><dd>Limpiar antes los datos que el motor ya no usa: alrededor de un 40 % menos de memoria.</dd></div><div><dt>En lugar de</dt><dd>Dejarlo como venía, algo más rápido.</dd></div><div><dt>La pega</dt><dd>Alrededor de un 12 % más de tiempo. Antes de publicarlo se comparó con 25 personajes y no cambió ninguna cifra.</dd></div></dl></details>
+<details class="quest-entry"><summary><span class="quest-id">D-003</span><span class="quest-heading"><strong>Traducir al mostrar</strong></span><span aria-hidden="true" class="quest-toggle"></span></summary><dl><div><dt>Elegí</dt><dd>Mantener una sola web en inglés y traducir cada texto al enseñarlo.</dd></div><div><dt>En lugar de</dt><dd>Tener una versión de cada pantalla por idioma.</dd></div><div><dt>La pega</dt><dd>Una frase nueva se ve en inglés hasta que alguien la añade al diccionario.</dd></div></dl></details>
+</div></section>
+<section class="wrap section" id="role"><h2>Mi papel</h2><div class="roles"><article><h3>Lo que hago yo</h3><p>Decido qué hace la herramienta y qué queda fuera, elijo el diseño entre varias propuestas, la uso, señalo lo que falla y apruebo cada idea nueva.</p></article><article><h3>Cómo lo compruebo</h3><p>Los cambios se comprueban con pruebas automáticas y, si tocan los cálculos, comparando las cifras con Path of Building 2.</p></article></div></section>
+<section class="wrap section credits" id="credits"><h2>Créditos</h2><p class="lede">Los cálculos son de <a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2">Path of Building 2</a>, un proyecto de su comunidad. Exile Workbench es un proyecto de aficionado: no está afiliado a Grinding Gear Games ni cuenta con su respaldo. Path of Exile 2 es una marca de Grinding Gear Games.</p></section>
+</main><footer class="wrap footer"><a href="https://github.com/riyn07">GitHub ↗</a><a href="https://www.linkedin.com/in/javier-gonzalez-dev/">LinkedIn ↗</a><a href="#main">Volver arriba ↑</a></footer>
 </body>
 </html>

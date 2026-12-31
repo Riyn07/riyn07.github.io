@@ -27,7 +27,9 @@ Run `python -m http.server 8000` and open `http://localhost:8000`.
 - [LinkedIn](https://www.linkedin.com/in/javier-gonzalez-dev/)
 - [GitHub](https://github.com/riyn07)
 
-All ERP screenshots contain fictitious data. No proprietary source code is included in this repository.
+All ERP screenshots contain fictitious data. No proprietary ERP source code is included in this repository.
+
+The Exile Workbench page shows selected interface fragments of a private project. Official game art is covered in its screenshots.
 
 
 The home pages include downloadable Spanish and English CVs in `assets/cv/`.
